@@ -5,9 +5,30 @@ body {
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  background-color: #fff;
+}
+
+body::-webkit-scrollbar {
+  width: 0px;
 }
 
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
+}
+
+@font-face {
+  font-family: "logo";
+  src: url("./TheHistoriaDemo.otf");
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "news";
+  src: url("./News.otf");
+  font-style: normal;
+}
+
+.App {
+  background-color: #fff;
 }
