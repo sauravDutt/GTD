@@ -32,3 +32,60 @@ code {
 .App {
   background-color: #fff;
 }
+
+.navbar-outter {
+  position: fixed;
+  z-index: 69;
+  margin: 0;
+  top: -10px;
+  padding-top: -15px;
+  width: 99.9%;
+  text-align: center;
+  background-color: #fff;
+}
+
+.outBox {
+  top: -2px;
+  margin: 0px auto;
+  width: 500px;
+  padding: 10px;
+  padding-top: 30px;
+  line-height: 35px;
+  border-radius: 15px;
+  border-top:0 ;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+  box-shadow: 5px 5px 5px #d0d0d0b6, -5px -5px 5px rgba(240, 240, 240, 0.651);
+}
+
+.brand-name {
+  user-select: none;
+  font-family: "News";
+  font-weight: 300;
+  font-size: 50px;
+  margin: 0;
+  padding: 0;
+  margin-top: 6px;
+}
+
+.lower {
+  margin: 0;
+  margin-bottom: -5px;
+  padding: 0;
+  font-family: "Logo";
+  cursor: pointer;
+  font-size: 20px;
+  font-weight: 100;
+  color: #00000083;
+}
+.lower span {
+  margin-left: 10px;
+}
+.secondFont {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 9px;
+  font-weight: 100;
+  padding: 0;
+  margin: 0;
+  letter-spacing: 0.5px;
+}
