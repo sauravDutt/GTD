@@ -35,7 +35,7 @@ code {
 
 .navbar-outter {
   position: fixed;
-  z-index: 69;
+  z-index: 999;
   margin: 0;
   top: -10px;
   padding-top: -15px;
@@ -55,7 +55,7 @@ code {
   border-top:0 ;
   border-top-left-radius: 0;
   border-top-right-radius: 0;
-  box-shadow: 5px 5px 5px #d0d0d0b6, -5px -5px 5px rgba(240, 240, 240, 0.651);
+  box-shadow: 5px 5px 10px #d0d0d065, -5px -5px 10px rgba(240, 240, 240, 0.329);
 }
 
 .brand-name {
@@ -88,4 +88,64 @@ code {
   padding: 0;
   margin: 0;
   letter-spacing: 0.5px;
+}
+.header-outter {
+  position: fixed;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+  width: 300px;
+  height: 79px;
+  margin-left: 4.9%;
+  bottom: 35px;
+  border-radius: 26px;
+  background: #fff;
+  box-shadow: 10px 10px 20px #afafafa9, -10px -10px 20px #ffffff80;
+}
+
+.buttons-outter {
+  width: 90%;
+  height: 90%;
+  display: grid;
+  justify-content: space-evenly;
+  align-items: center;
+  grid-template-columns: auto auto auto auto;
+}
+.button-outter {
+  text-decoration: none;
+  color: #000;
+  cursor: pointer;
+  height: 55px;
+  width: 55px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  background-color: #f3f3f346;
+}
+
+.button-outter:hover {
+  background-color: #000000bb;
+  color: #fff;
+}
+
+@media screen and (max-width: 500px) {
+  .outBox {
+    width: 300px;
+    line-height: 30px;
+  }
+
+  .brand-name {
+    font-size: 40px;
+  }
+  .lower{
+    font-size: 15px;
+  }
+
+  .header-outter {
+    width: 80%;
+    margin-left: 10%;
+  }
+
 }
