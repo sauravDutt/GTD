@@ -147,7 +147,7 @@ code {
 }
 
 .designer-intro-outter {
-  border: 2px solid #000000ab;
+  border: 2px solid #00000066;
   border-radius: 10px;
   width: 535px;
   padding: 10px;
@@ -170,6 +170,7 @@ code {
 }
 .designer-intro-outter:hover {
   color: #000;
+  border: 2px solid #000000c9;
 }
 .upper-spacing {
   width: 100%;
@@ -179,8 +180,23 @@ code {
   width: 100%;
   height: 125px;
 }
-.designer-intro-outter h1, .designer-intro-outter h3 {
+.designer-intro-outter h3 {
   margin: 0;
+  position: absolute;
+  margin-top: -22px;
+  margin-left: 75px;
+  margin-bottom: 10px;
+}
+.designer-intro-outter h1 {
+  margin: 0;
+  position: absolute;
+  margin-top: -60px;
+  margin-left: 75px;
+}
+.profile-img {
+  width: 50px;
+  border-radius: 50px;
+  border: 4px solid rgba(0, 128, 0, 0.294);
 }
 @media screen and (max-width: 500px) {
   .outBox {
@@ -199,16 +215,26 @@ code {
     width: 80%;
     margin-left: 10%;
   }
+
+  
   .designer-intro-outter {
     width: 332px;
+  }
+  .designer-intro-outter h1 {
+    font-size: 20px;
+    margin-top: -55px;
+  }
+  .designer-intro-outter h3{
+    font-size: 15px;
+    margin-top: -29px;
   }
   .workOne-outter {
     width: 150px;
   }
-  .designer-intro-outter h1, .workOne-outter h1 {
+  .workOne-outter h1 {
     font-size: 20px;
   }
-  .designer-intro-outter h3, .workOne-outter h3{
+  .workOne-outter h3{
     font-size: 15px;
   }
   .designer-intro-outter p, .workOne-outter p {
