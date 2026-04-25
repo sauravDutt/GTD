@@ -152,12 +152,14 @@ code {
   width: 535px;
   padding: 10px;
   color: #00000065;
+  cursor: pointer;
 }
 .workOne-outter {
   border: 2px solid #000000ab;
   border-radius: 10px;
   width: 250px;
   padding: 10px;
+  cursor: pointer;
   color: #00000065;
 }
 .workOne-outter:hover {
