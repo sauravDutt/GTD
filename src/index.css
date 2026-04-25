@@ -151,7 +151,11 @@ code {
   border: 2px solid #000000ab;
   border-radius: 10px;
   width: 250px;
-  padding: 5px;
+  padding: 10px;
+  color: #00000065;
+}
+.designer-intro-outter:hover {
+  color: #000;
 }
 .upper-spacing {
   width: 100%;
@@ -164,7 +168,6 @@ code {
 .designer-intro-outter h1, .designer-intro-outter h3 {
   margin: 0;
 }
-
 @media screen and (max-width: 500px) {
   .outBox {
     width: 300px;
@@ -186,7 +189,7 @@ code {
     width: 150px;
   }
   .designer-intro-outter h1 {
-    font-size: 30px;
+    font-size: 20px;
   }
   .designer-intro-outter h3 {
     font-size: 15px;
