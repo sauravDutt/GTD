@@ -19,6 +19,7 @@ function App() {
             <DesignerIntro/>
             <DesignerIntro/>
             <DesignerIntro/>
+            <div className='upper-spacing-two'></div>
       </div>
         
       

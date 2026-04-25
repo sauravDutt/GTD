@@ -157,6 +157,10 @@ code {
   width: 100%;
   height: 100px;
 }
+.upper-spacing-two{
+  width: 100%;
+  height: 125px;
+}
 .designer-intro-outter h1, .designer-intro-outter h3 {
   margin: 0;
 }
@@ -177,6 +181,18 @@ code {
   .header-outter {
     width: 80%;
     margin-left: 10%;
+  }
+  .designer-intro-outter {
+    width: 150px;
+  }
+  .designer-intro-outter h1 {
+    font-size: 30px;
+  }
+  .designer-intro-outter h3 {
+    font-size: 15px;
+  }
+  .designer-intro-outter p {
+    font-size: 12px;
   }
 
 }
