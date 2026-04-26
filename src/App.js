@@ -7,29 +7,34 @@ import WorkOne from './components/WorkOne';
 import MusicPlay from './components/MusicPlay';
 import Github from './components/Github';
 
+import { MotionConfig } from "framer-motion";
+
 function App() {
   return (
-    <div className="App">
-      <NavBar />
-      <Buttons/>
-      <div className="article-outter">
-            <div className='upper-spacing'></div>
-            <DesignerIntro/>
-            <MusicPlay/>
-            <Github/>
-            <WorkOne/>
-            <WorkOne/>
-            <WorkOne/>
-            <WorkOne/>
-            <WorkOne/>
-            <WorkOne/>
-            <WorkOne/>
-            <WorkOne/>
-            <div className='upper-spacing-two'></div>
-      </div>
+    
+      <div className="App">
+        <NavBar />
+        <Buttons/>
+        <div className="article-outter">
+              <div className='upper-spacing'></div>
+              <MotionConfig transition={{ duration: 0.5 }}>
+                <DesignerIntro/>
+                <MusicPlay/>
+                <Github/>
+                <WorkOne/>
+                <WorkOne/>
+                <WorkOne/>
+                <WorkOne/>
+                <WorkOne/>
+                <WorkOne/>
+                <WorkOne/>
+                <WorkOne/>
+              </MotionConfig>
+              <div className='upper-spacing-two'></div>
+        </div>
+          
         
-      
-    </div>
+      </div>
   );
 }
 
