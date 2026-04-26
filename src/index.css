@@ -36,7 +36,8 @@ code {
 .navbar-outter {
   position: fixed;
   margin: 0;
-  top: -10px;
+  background-color: #fff;
+  z-index: 999;
   padding-top: -15px;
   padding-bottom: 20px;
   width: 99.9%;
@@ -44,17 +45,20 @@ code {
 }
 
 .outBox {
-  top: -2px;
-  margin: 0px auto;
+  position: fixed;
+  top: 4%;
+  left: 50%;
+  transform: translate(-50%, -50%);
   width: 500px;
-  z-index: 99 !important;
   padding: 10px;
+  z-index: 999;
   padding-top: 30px;
   background-color: #fff;
   line-height: 35px;
   border-radius: 15px;
   border-top:0 ;
   border-top-left-radius: 0;
+  text-align: center;
   border-top-right-radius: 0;
   box-shadow: 5px 5px 10px #d0d0d065, -5px -5px 10px rgba(240, 240, 240, 0.329);
 }
@@ -145,11 +149,16 @@ code {
   z-index: 10px;
 }
 
+.readMore-text ul  {
+  font-size: 14px;
+}
+
 .designer-intro-outter {
   border: 2px solid #00000066;
   border-radius: 10px;
   width: 535px;
   padding: 10px;
+  z-index: 30;
   color: #00000065;
   cursor: pointer;
 }

@@ -1,6 +1,5 @@
 const NavBar = () => {
   return (
-    <div className="navbar-outter">
       <div className="outBox">
         <div className="app-title">
           
@@ -11,7 +10,6 @@ const NavBar = () => {
           
         </div>
       </div>
-    </div>
   );
 };
 
