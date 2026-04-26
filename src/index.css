@@ -157,9 +157,11 @@ code {
   float: right;
   background-color: transparent;
   border: 2px solid #0000007b;
-  border-radius: 5px;
+  border-radius: 10px;
   cursor: pointer;
-  padding: 5px;
+  letter-spacing: 1px;
+  padding: 5px 10px 5px 10px;
+
 }
 .designer-intro-outter  button:hover {
   background-color: #000;
@@ -191,13 +193,10 @@ code {
   border: 2px solid #000000c9;
 }
 .music-outter h1{
-  margin: 0;
-  margin-top: 5px;
-}
-.music-outter h1 {
-  font-size: 15px;
+  font-size: 19px;
   color: #000;
 }
+
 .music-outter button {
   float: right;
   border-radius: 50px;
@@ -268,10 +267,12 @@ code {
   .designer-intro-outter h1 {
     font-size: 20px;
     margin-top: -55px;
+
   }
   .designer-intro-outter h3{
     font-size: 15px;
-    margin-top: -29px;
+    margin-top: -20px;
+    margin-bottom: 30px;
   }
   .workOne-outter {
     width: 150px;
@@ -281,9 +282,6 @@ code {
   }
   .music-outter h1 {
     font-size: 15px;
-  }
-  .music-outter h3 {
-    font-size: 12px;
   }
   .workOne-outter h1 {
     font-size: 20px;
