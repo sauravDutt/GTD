@@ -241,6 +241,11 @@ code {
   justify-content: center;
   align-items: center;
 }
+
+.bigger-title {
+  font-size: 15px;
+}
+
 .music-outter button:hover {
   background-color: #45035ddd;
   color: #fff;
