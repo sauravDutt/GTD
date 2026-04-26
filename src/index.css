@@ -184,10 +184,28 @@ code {
   cursor: pointer;
   color: #00000065;
 }
+.workOne-outter button {
+  float: right;
+  background-color: #fff;
+  border: 1px solid #00000025;
+  border-radius: 50px;
+  width: 48px;
+  height: 48px;
+  cursor: pointer;
+  padding: 5px 10px 5px 10px;
+  display: grid;
+  justify-content: center;
+  align-items: center;
+}
+.workOne-outter button:hover {
+  background-color: #000;
+  color: #fff;
+}
 .music-outter:hover {
   color: #000;
   border: 2px solid #000000c9;
 }
+
 .workOne-outter:hover {
   color: #000;
   border: 2px solid #000000c9;
@@ -195,18 +213,28 @@ code {
 .music-outter h1{
   font-size: 19px;
   color: #000;
+  margin-left: 2px;
+}
+.music-outter p {
+  margin-left: 2px;
 }
 
 .music-outter button {
   float: right;
   border-radius: 50px;
-  border: 3px solid #00b51272;
-  height: 35px;
-  width: 35px;
+  border: 3px solid #7a00a756;
+  height: 45px;
+  width: 45px;
   background-color: transparent;
   display: grid;
   justify-content: center;
+  cursor: pointer;
   align-items: center;
+}
+.music-outter button:hover {
+  background-color: #45035ddd;
+  color: #fff;
+  border: 3px solid #6001838e;
 }
 .workOne-outter h1, .workOne-outter h3 {
   margin: 0;

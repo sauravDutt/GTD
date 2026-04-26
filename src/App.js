@@ -5,6 +5,7 @@ import Buttons from './components/Buttons';
 import DesignerIntro from './components/DesignerIntro';
 import WorkOne from './components/WorkOne';
 import MusicPlay from './components/MusicPlay';
+import Github from './components/Github';
 
 function App() {
   return (
@@ -15,7 +16,7 @@ function App() {
             <div className='upper-spacing'></div>
             <DesignerIntro/>
             <MusicPlay/>
-            <WorkOne/>
+            <Github/>
             <WorkOne/>
             <WorkOne/>
             <WorkOne/>

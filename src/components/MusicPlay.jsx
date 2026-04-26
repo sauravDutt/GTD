@@ -24,7 +24,7 @@ const MusicPlay = () => {
             </p>
             <audio ref={audioRef} src={process.env.PUBLIC_URL+"/music/backgroundMusic.mp3"} />
             <button onClick={togglePlay}>
-                {isPlaying ? <PauseIcon/> : <PlayArrowIcon/>}
+                {isPlaying ? <PauseIcon style={{ fontSize: 30}}/> : <PlayArrowIcon style={{ fontSize: 30}}/>}
             </button>
         </div>
     )
