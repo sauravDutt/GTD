@@ -6,8 +6,9 @@ const DesignerIntro = () => {
             <h1>Saurav Dutt</h1>
             <h3>Industrial Product Designer</h3>
             <p>
-                Welcome to Good Time Design or GTD my personal design portfolio, click on the box to know more about me, or explore my other projects.  
+                Welcome to <strong>Good Time Design</strong> or <strong>GTD</strong>, a personal design portfolio, expressing my various domains of sustainable design solutions following design methodologies and philosophies. 
             </p>
+            <button>Read more</button>
         </div>
     )
 }

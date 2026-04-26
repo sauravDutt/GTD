@@ -35,7 +35,6 @@ code {
 
 .navbar-outter {
   position: fixed;
-  background-color: transparent;
   margin: 0;
   top: -10px;
   padding-top: -15px;
@@ -154,16 +153,61 @@ code {
   color: #00000065;
   cursor: pointer;
 }
+.designer-intro-outter  button {
+  float: right;
+  background-color: transparent;
+  border: 2px solid #0000007b;
+  border-radius: 5px;
+  cursor: pointer;
+  padding: 5px;
+}
+.designer-intro-outter  button:hover {
+  background-color: #000;
+  border: 2px solid #fff;
+  color: #fff;
+}
 .workOne-outter {
-  border: 2px solid #000000ab;
+  border: 2px solid #00000066;
   border-radius: 10px;
   width: 250px;
   padding: 10px;
   cursor: pointer;
   color: #00000065;
 }
+.music-outter{
+  border: 2px solid #00000066;
+  border-radius: 10px;
+  width: 250px;
+  padding: 10px;
+  cursor: pointer;
+  color: #00000065;
+}
+.music-outter:hover {
+  color: #000;
+  border: 2px solid #000000c9;
+}
 .workOne-outter:hover {
   color: #000;
+  border: 2px solid #000000c9;
+}
+.music-outter h1{
+  margin: 0;
+  margin-top: 5px;
+}
+.music-outter h1 {
+  font-size: 15px;
+  color: #000;
+}
+.music-outter button {
+  float: right;
+  border-radius: 50px;
+  border: 3px solid #00b51272;
+  height: 35px;
+  width: 35px;
+  background-color: transparent;
+  display: grid;
+  justify-content: center;
+  align-items: center;
 }
 .workOne-outter h1, .workOne-outter h3 {
   margin: 0;
@@ -182,19 +226,20 @@ code {
 }
 .designer-intro-outter h3 {
   margin: 0;
-  position: absolute;
   margin-top: -22px;
   margin-left: 75px;
   margin-bottom: 10px;
 }
 .designer-intro-outter h1 {
   margin: 0;
-  position: absolute;
-  margin-top: -60px;
+  margin-top: -67px;
   margin-left: 75px;
+  margin-bottom: 23px;
 }
 .profile-img {
   width: 50px;
+  margin-top: 10px;
+  margin-left: 5px;
   border-radius: 50px;
   border: 4px solid rgba(0, 128, 0, 0.294);
 }
@@ -231,13 +276,22 @@ code {
   .workOne-outter {
     width: 150px;
   }
+  .music-outter {
+    width: 150px;
+  }
+  .music-outter h1 {
+    font-size: 15px;
+  }
+  .music-outter h3 {
+    font-size: 12px;
+  }
   .workOne-outter h1 {
     font-size: 20px;
   }
   .workOne-outter h3{
     font-size: 15px;
   }
-  .designer-intro-outter p, .workOne-outter p {
+  .designer-intro-outter p, .workOne-outter p, .music-outter p {
     font-size: 12px;
   }
 

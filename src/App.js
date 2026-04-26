@@ -4,6 +4,7 @@ import './index.css';
 import Buttons from './components/Buttons';
 import DesignerIntro from './components/DesignerIntro';
 import WorkOne from './components/WorkOne';
+import MusicPlay from './components/MusicPlay';
 
 function App() {
   return (
@@ -13,7 +14,7 @@ function App() {
       <div className="article-outter">
             <div className='upper-spacing'></div>
             <DesignerIntro/>
-            <WorkOne/>
+            <MusicPlay/>
             <WorkOne/>
             <WorkOne/>
             <WorkOne/>
