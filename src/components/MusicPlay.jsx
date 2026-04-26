@@ -19,6 +19,7 @@ const MusicPlay = () => {
     return(
          <div className="music-outter">
             <h1>A Shadow's Lament </h1>
+            <h3>- Pianza</h3>
             <p>
                 A Shadow's Lament by Pianza, released in 2023 is a perfect song for my portfolio background music.
             </p>
