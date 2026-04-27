@@ -176,23 +176,7 @@ code {
   color: #00000065;
   cursor: pointer;
 }
-.Behind-product-text button{
-  position: absolute;
-  background-color: transparent;
-  border: 2px solid #0000007b;
-  border-radius: 10px;
-  cursor: pointer;
-  letter-spacing: 1px;
-  margin-top: 33%;
-  margin-left: 56%;
-  padding: 5px 10px 5px 10px;
-  z-index: 70;
-}
-.Behind-product-text button:hover {
-  background-color: #000;
-  border: 2px solid #fff;
-  color: #fff;
-}
+
 .csc-outter {
   color: #000;
   overflow: hidden;
@@ -374,10 +358,7 @@ code {
   .test-back-text {
     font-size: 35px;
   }
-  .Behind-product-text button{
-    margin-top: 39%;
-    margin-left: 57%;
-  }
+  
   .designIntroduction-img {
     width: 334px;
     margin-top: -296px;
