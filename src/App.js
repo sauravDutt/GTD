@@ -6,6 +6,7 @@ import DesignerIntro from './components/DesignerIntro';
 import WorkOne from './components/WorkOne';
 import MusicPlay from './components/MusicPlay';
 import Github from './components/Github';
+import CSC from './components/CSC';
 
 import { MotionConfig } from "framer-motion";
 
@@ -21,8 +22,7 @@ function App() {
                 <DesignerIntro/>
                 <MusicPlay/>
                 <Github/>
-                <WorkOne/>
-                <WorkOne/>
+                <CSC/>
                 <WorkOne/>
                 <WorkOne/>
                 <WorkOne/>
