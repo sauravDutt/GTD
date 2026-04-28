@@ -34,12 +34,17 @@ code {
   src: url("./News.otf");
   font-style: normal;
 }
-.test-back-text {
+.Behind-product-text h1 {
   font-family: "testFont";
-  font-size: 50px;
+  font-size: 45px;
+  margin: 0;
+  margin-left: 5px;
   color: #000;
   z-index: 0;
-
+}
+.Behind-product-text p{
+  margin: 0;
+  margin-left: 5px;
 }
 .App {
   background-color: #fff;
@@ -183,7 +188,7 @@ code {
   border: 2px solid #000000e9;
   border-radius: 10px;
   width: 535px;
-  height: 430px;
+  height: 450px;
   padding: 10px;
   z-index: 30;
   cursor: pointer;
@@ -193,13 +198,15 @@ code {
 }
 .Behind-product-text {
   width: 100%;
-  height: 100%;
+  height: 90%;
 }
+
 .designIntroduction-img {
-  width: 518px;
+  width: 517px;
   position: absolute;
+  margin-left: 10px;
   z-index: 45;
-  margin-top: -450px;
+  margin-top: -410px;
 }
 .designer-intro-outter  button {
   float: right;
@@ -355,13 +362,17 @@ code {
     width: 332px;
     height: 290px;
   }
-  .test-back-text {
+  .Behind-product-text h1  {
     font-size: 35px;
+  }
+  .Behind-product-text p{
+    margin: 0;
   }
   
   .designIntroduction-img {
-    width: 334px;
-    margin-top: -296px;
+    width: 325px;
+    margin-top: -263px;
+    margin-left: 7px;
   }
 
   .designer-intro-outter {

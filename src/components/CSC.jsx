@@ -9,8 +9,8 @@ const CSC = () => {
             className="csc-outter"
         >
             <div className="Behind-product-text">
-                <h1 className="test-back-text">Product Design</h1>
-                
+                <h1>treat dispenser</h1>
+                <p>Conceptual Design</p>
             </div>
             
             <img src={process.env.PUBLIC_URL+"/img/DesignOne.png"} alt="profile" className="designIntroduction-img" />
