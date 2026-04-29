@@ -6,6 +6,7 @@ import DesignerIntro from './components/DesignerIntro';
 import WorkOne from './components/WorkOne';
 import MusicPlay from './components/MusicPlay';
 import Github from './components/Github';
+import AboutDispenser from './components/AboutDispenser'
 import CSC from './components/CSC';
 
 import { MotionConfig } from "framer-motion";
@@ -21,16 +22,14 @@ function App() {
               <MotionConfig transition={{ duration: 0.5 }}>
                 
                 <CSC/>
+                <AboutDispenser/>
+                
                 <Github/>
                 <MusicPlay/>
                 
                 <WorkOne/>
                 <WorkOne/>
-                <WorkOne/>
-                <WorkOne/>
                 
-                <WorkOne/>
-                <WorkOne/>
                 <DesignerIntro/>
               </MotionConfig>
               <div className='upper-spacing-two'></div>
