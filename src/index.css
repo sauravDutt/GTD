@@ -410,6 +410,15 @@ code {
     margin: 0 auto;
     margin-top: 0px;
   }
+  .view-angle-h4-upper{
+    text-align: center;
+    background-color: rgb(146, 246, 131);
+    padding: 5px 12px;
+    border-radius: 5px;
+    width: 100px;
+    margin: 0 auto;
+    margin-top: -15px;
+  }
 @media screen and (max-width: 600px) {
   .outBox {
     width: 300px;
@@ -451,7 +460,7 @@ code {
   
   .designIntroduction-img {
     width: 325px;
-    margin-top: -270px;
+    margin-top: -276px;
     margin-left: 7px;
   }
   .designIntroduction-img-down{
@@ -486,6 +495,20 @@ code {
   .workOne-outter h3{
     font-size: 15px;
   }
+  .designIntroduction-img-small {
+  width: 280px;
+  position: absolute;
+  margin-left: 28px;
+  z-index: 45;
+  margin-top: -209px;
+}
+.designIntroduction-img-small-back {
+  width: 225px;
+  position: absolute;
+  margin-left: 55px;
+  z-index: 45;
+  margin-top: -205px;
+}
   .designer-intro-outter p, .workOne-outter p, .music-outter p {
     font-size: 12px;
   }

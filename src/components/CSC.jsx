@@ -43,7 +43,7 @@ const CSC = () => {
         return(
             <>
             <img src={process.env.PUBLIC_URL+"/img/mainMachine.png"} alt="profile" className="designIntroduction-img-down" />
-            <h4 className="view-angle-h4">Internal Mechanism</h4>
+            <h4 className="view-angle-h4-upper">Internal Mechanism</h4>
             </>
         )
     }
