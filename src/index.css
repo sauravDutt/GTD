@@ -158,9 +158,9 @@ code {
   overflow: hidden;
   width: 97%;
   gap: 15px;
-  height: 100%;
   justify-content: center;
-  align-items: flex-start;
+  align-items:  flex-start;
+  height: 100%;
   padding: 5px;
   border-radius: 10px;
   margin: 0 auto;
@@ -200,7 +200,34 @@ code {
   width: 100%;
   height: 90%;
 }
-
+  .control-btns-outter {
+    width: 525px;
+    height: 40px;
+    z-index: 55;
+    display: grid;
+    padding: 0px ;
+    grid-template-columns: auto auto;
+    justify-content: space-between;
+    position: absolute;
+    margin-top: 0px;
+    margin-left: 3px;
+  }
+  .control-btns-outter button {
+    background-color: #fff;
+    border: 2px solid #0000009a;
+    border-radius: 50px;
+    width: 42px;
+    height: 42px;
+    cursor: pointer;
+    padding: 0 10px 0 10px;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+  }
+  .control-btns-outter button:hover {
+    background-color: #000;
+    color: #fff;
+  }
 .designIntroduction-img {
   width: 517px;
   position: absolute;
@@ -362,6 +389,12 @@ code {
     width: 332px;
     height: 290px;
   }
+  .control-btns-outter {
+    width: 325px;
+    height: 30px;
+    margin-top: -10px;
+  }
+
   .Behind-product-text h1  {
     font-size: 35px;
   }

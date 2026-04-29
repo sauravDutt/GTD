@@ -19,16 +19,19 @@ function App() {
         <div className="article-outter">
               <div className='upper-spacing'></div>
               <MotionConfig transition={{ duration: 0.5 }}>
-                <DesignerIntro/>
-                <MusicPlay/>
-                <Github/>
+                
                 <CSC/>
+                <Github/>
+                <MusicPlay/>
+                
                 <WorkOne/>
                 <WorkOne/>
                 <WorkOne/>
                 <WorkOne/>
+                
                 <WorkOne/>
                 <WorkOne/>
+                <DesignerIntro/>
               </MotionConfig>
               <div className='upper-spacing-two'></div>
         </div>
