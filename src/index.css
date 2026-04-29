@@ -159,7 +159,7 @@ code {
   width: 97%;
   gap: 15px;
   justify-content: center;
-  align-items:  flex-start;
+  /* align-items:  flex-start; */
   height: 100%;
   padding: 5px;
   border-radius: 10px;
@@ -245,7 +245,21 @@ code {
   position: absolute;
   margin-left: 10px;
   z-index: 45;
-  margin-top: -420px;
+  margin-top: -425px;
+}
+.designIntroduction-img-small {
+  width: 390px;
+  position: absolute;
+  margin-left: 60px;
+  z-index: 45;
+  margin-top: -305px;
+}
+.designIntroduction-img-small-back {
+  width: 360px;
+  position: absolute;
+  margin-left: 80px;
+  z-index: 45;
+  margin-top: -335px;
 }
 .designIntroduction-img-down {
   width: 517px;

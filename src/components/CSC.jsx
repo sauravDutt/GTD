@@ -31,6 +31,30 @@ const CSC = () => {
             </>
         )
     }
+     const FourthImg = () => {
+        return(
+            <>
+            <img src={process.env.PUBLIC_URL+"/img/back.png"} alt="profile" className="designIntroduction-img-small-back" />
+            <h4 className="view-angle-h4">Back View</h4>
+            </>
+        )
+    }
+    const FifthImg = () => {
+        return(
+            <>
+            <img src={process.env.PUBLIC_URL+"/img/mainMachine.png"} alt="profile" className="designIntroduction-img-down" />
+            <h4 className="view-angle-h4">Internal Mechanism</h4>
+            </>
+        )
+    }
+    const SixthImg = () => {
+        return(
+            <>
+            <img src={process.env.PUBLIC_URL+"/img/front.png"} alt="profile" className="designIntroduction-img-small" />
+            <h4 className="view-angle-h4">Front View</h4>
+            </>
+        )
+    }
 
     const ShowImg = ({typeOfImg}) => {
         switch(typeOfImg) {
@@ -40,8 +64,14 @@ const CSC = () => {
                 return <SecondImg/>;
             case 3:
                 return <ThirdImg/>;
+            case 4:
+                return <FifthImg/>;
+            case 5:
+                return <FourthImg/>;
+            case 6:
+                return <SixthImg/>;
             default:
-                return <ThirdImg/>;
+                return <SecondImg/>;
         }
     }
  
