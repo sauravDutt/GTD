@@ -17,6 +17,9 @@ code {
     monospace;
 }
 
+.App {
+  background-color: #fff;
+}
 @font-face {
   font-family: "logo";
   src: url("./TheHistoriaDemo.otf");

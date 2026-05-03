@@ -1,7 +1,7 @@
 
 import HomeRoundedIcon from "@mui/icons-material/HomeRounded";
-import StoreRoundedIcon from '@mui/icons-material/StoreRounded';
 import ShoppingCartRoundedIcon from '@mui/icons-material/ShoppingCartRounded';
+import SchoolIcon from '@mui/icons-material/School';
 import AccountCircleOutlinedIcon from "@mui/icons-material/AccountCircleOutlined";
 
 const Buttons = () => {
@@ -13,7 +13,7 @@ const Buttons = () => {
             <HomeRoundedIcon fontSize="large" sx={{ width: "100%" }} />
           </div>
           <div className="button-outter">
-            <StoreRoundedIcon fontSize="large" sx={{ width: "100%" }} />
+            <SchoolIcon fontSize="large" sx={{ width: "100%" }} />
           </div>
           <div className="button-outter">
             <ShoppingCartRoundedIcon fontSize="large" sx={{ width: "100%" }} />
