@@ -6,6 +6,9 @@ const HiddenContent = () => {
             With modules like a camera, a microphone, or a pet-usable button, the modular design enables various individual users to <strong>customise and optimise the dispensers to their needs</strong>, enabling a <mark>pet-centred design</mark> and improving a pet's <u>cognitive thinking abilities</u> by <strong>operant conditioning</strong> the pet to interact with the products themselves.
             <br/>
             <br/>
+            The initial conceptual design is kept simple, allowing people with no mechanical experience or education to easily assemble and use the appliance. The mobile application enables adding different modules, like joining Lego bricks. <strong>A hands-on assembly process educates the user about different parts of the product, making it easier to maintain and do self-repairs</strong>.  
+            <br/>
+            <br/>
         </>
     )
 }
