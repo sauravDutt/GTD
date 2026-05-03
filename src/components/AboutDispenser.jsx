@@ -1,12 +1,32 @@
+import { useState } from "react";
+
+const HiddenContent = () => {
+    return(
+        <>
+            With modules like a camera, a microphone, or a pet-usable button, the modular design enables various individual users to <strong>customise and optimise the dispensers to their needs</strong>, enabling a <mark>pet-centred design</mark> and improving a pet's <u>cognitive thinking abilities</u> by <strong>operant conditioning</strong> the pet to interact with the products themselves.
+            <br/>
+            <br/>
+        </>
+    )
+}
 
 const AboutDispenser = () => {
+
+    const [isOpen, setIsOpen] = useState(false);
 
     return(
         <div className="dispenser-outter">
             <h1>treat dispenser</h1>
             <h3>Design insights</h3>
             <p>
-                With the variety of treat dispensers available on the market, GTD proposes a sustainable and innovative new product for the busy pet owners who are under constant stress of feeding their furry babies while they are away at work: a modular and simple-to-assemble, durable and long-lasting treat and food dispenser, putting the modern pet owner’s mind at ease about their pets being well fed. The modular design allows different individual users to personalise and optimise the dispensers to their needs with modules like a baby camera, a microphone or a pet-usable button, allowing a pet-centred design and increasing a pet's cognitive thinking skills by operant conditioning the pet to interact with the products themselves.
+                Given the range of treat dispensers on the market, GTD offers a sustainable and cutting-edge new product for busy pet owners who are constantly <strong>stressed about feeding their furry babies</strong> while they are away at work: a modular, easy-to-assemble, long-lasting treat and food dispenser that will ease modern pet owners' concerns about their pets' <strong>proper nutrition</strong>. 
+                <br/>
+                <br/>
+                {isOpen ? <HiddenContent/> : null}
+                <button onClick={() => setIsOpen(!isOpen)}>
+                    {isOpen ? "Read Less" : "Read More"}
+                </button>
+                <br/>
                 <br/>
                 <br/>
                 the new and improved website is under development. In the meantime, you can check out my <a href="https://www.instagram.com/goodtime__design/" target="_blank" rel="noopener noreferrer">Instagram</a> for more updates and content.

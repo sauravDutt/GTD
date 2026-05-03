@@ -20,6 +20,9 @@ code {
 .App {
   background-color: #fff;
 }
+mark {
+  padding: 0px 6px ;
+}
 @font-face {
   font-family: "logo";
   src: url("./TheHistoriaDemo.otf");
@@ -277,6 +280,20 @@ code {
 
 }
 .designer-intro-outter  button:hover {
+  background-color: #000;
+  border: 2px solid #fff;
+  color: #fff;
+}
+.dispenser-outter p button {
+  float: right;
+  background-color: transparent;
+  border: 2px solid #0000007b;
+  border-radius: 10px;
+  cursor: pointer;
+  letter-spacing: 1px;
+  padding: 5px 10px 5px 10px;
+}
+.dispenser-outter p button :hover {
   background-color: #000;
   border: 2px solid #fff;
   color: #fff;
