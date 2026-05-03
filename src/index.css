@@ -64,20 +64,17 @@ code {
 
 .outBox {
   position: fixed;
-  top: 4%;
+  top: 5%;
   left: 50%;
   transform: translate(-50%, -50%);
   width: 500px;
   padding: 10px;
   z-index: 999;
-  padding-top: 30px;
+  padding-top: 20px;
   background-color: #fff;
   line-height: 35px;
   border-radius: 15px;
-  border-top:0 ;
-  border-top-left-radius: 0;
   text-align: center;
-  border-top-right-radius: 0;
   box-shadow: 5px 5px 10px #d0d0d065, -5px -5px 10px rgba(240, 240, 240, 0.329);
 }
 
