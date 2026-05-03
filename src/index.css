@@ -50,9 +50,6 @@ code {
   margin: 0;
   margin-left: 5px;
 }
-.App {
-  background-color: #fff;
-}
 
 .navbar-outter {
   position: fixed;
@@ -157,7 +154,7 @@ code {
   display: flex;
   flex-wrap: wrap;
   overflow: hidden;
-  width: 97%;
+  width: 840px;
   gap: 15px;
   justify-content: center;
   /* align-items:  flex-start; */
@@ -420,8 +417,10 @@ code {
     margin: 0 auto;
     margin-top: -15px;
   }
-@media screen and (max-width: 600px) {
-  
+@media screen and (max-width: 800px) {
+  .article-outter {
+    width: 97%;
+  }
 .upper-spacing {
   height: 80px;
 }
