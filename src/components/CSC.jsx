@@ -55,6 +55,14 @@ const CSC = () => {
             </>
         )
     }
+    const SeventhImg = () => {
+        return(
+            <>
+            <img src={process.env.PUBLIC_URL+"/img/newTwo.png"} alt="profile" className="designIntroduction-img-sm" />
+            <h4 className="view-angle-h4">Raspberry Pi Zero</h4>
+            </>
+        )
+    }
 
     const ShowImg = ({typeOfImg}) => {
         switch(typeOfImg) {
@@ -70,6 +78,8 @@ const CSC = () => {
                 return <FourthImg/>;
             case 6:
                 return <SixthImg/>;
+            case 7:
+                return <SeventhImg/>;
             default:
                 return <FifthImg/>;
         }
