@@ -253,7 +253,7 @@ mark {
   position: absolute;
   margin-left: 60px;
   z-index: 45;
-  margin-top: -325px;
+  margin-top: -315px;
 }
 .designIntroduction-img-small {
   width: 400px;
@@ -496,9 +496,9 @@ mark {
     margin-left: 7px;
   }
   .designIntroduction-img-sm {
-    width: 325px;
-    margin-top: -250px;
-    margin-left: 7px;
+    width: 260px;
+    margin-top: -215px;
+    margin-left: 45px;
   }
   .designIntroduction-img-down{
     width: 325px;
