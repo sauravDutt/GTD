@@ -59,7 +59,7 @@ const CSC = () => {
         return(
             <>
             <img src={process.env.PUBLIC_URL+"/img/newTwo.png"} alt="profile" className="designIntroduction-img-sm" />
-            <h4 className="view-angle-h4">Raspberry Pi Zero</h4>
+            <h4 className="view-angle-h4">Logic</h4>
             </>
         )
     }

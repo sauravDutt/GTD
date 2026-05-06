@@ -450,7 +450,9 @@ mark {
 }
   
   .outBox {
-    width: 300px;
+    width: 100%;
+    margin-top: -5px;
+    padding-bottom: 15px;
     line-height: 30px;
   }
 
