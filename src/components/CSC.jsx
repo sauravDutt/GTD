@@ -81,7 +81,7 @@ const CSC = () => {
             case 7:
                 return <SeventhImg/>;
             default:
-                return <FifthImg/>;
+                return <SeventhImg/>;
         }
     }
  
