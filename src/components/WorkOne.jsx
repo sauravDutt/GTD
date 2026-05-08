@@ -5,7 +5,35 @@ const WorkOne = () => {
             <h1>Skills</h1>
             <h3>Web Development</h3>
             <p>
-                Lorem ipsum dolor sit, amet consectetur 
+                <ul>
+                    <li>
+                        HTML
+                    </li>
+                    <li>
+                        CSS
+                    </li>
+                    <li>
+                        JavaScript
+                    </li>
+                    <li>
+                        React
+                    </li>
+                    <li>
+                        Node.js
+                    </li>
+                    <li>
+                        Three js
+                    </li>
+                    <li>
+                        Google Firebase
+                    </li>
+                    <li>
+                        Creating APIs
+                    </li>
+                    <li>
+                        Database Management
+                    </li>
+                </ul>
             </p>
         </div>
     )

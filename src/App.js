@@ -10,6 +10,7 @@ import AboutDispenser from './components/AboutDispenser'
 import CSC from './components/CSC';
 
 import { MotionConfig } from "framer-motion";
+import WorkTwo from './components/WorkTwo';
 
 function App() {
   return (
@@ -28,8 +29,7 @@ function App() {
                 <MusicPlay/>
                 
                 <WorkOne/>
-                <WorkOne/>
-                
+                <WorkTwo/>
                 <DesignerIntro/>
               </MotionConfig>
               <div className='upper-spacing-two'></div>
