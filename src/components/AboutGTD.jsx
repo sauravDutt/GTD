@@ -24,7 +24,7 @@ const AboutGTD = () => {
 
     return (
         <MotionConfig transition={{ duration: 0.5 }}>
-            <motion.div style={{ marginBottom: "15px" }} animate={{ height }}>
+            <motion.div style={{ marginBottom: "5px" }} animate={{ height }}>
                 <div ref={ref} className="left-discover">
                 <div className="div-left">
                     <h1>

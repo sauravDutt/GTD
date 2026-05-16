@@ -1,4 +1,7 @@
 import { useState } from "react";
+import useMeasure from "react-use-measure";
+
+import { motion, MotionConfig } from "framer-motion";
 
 const HiddenContent = () => {
     return(
@@ -14,27 +17,33 @@ const HiddenContent = () => {
 }
 
 const AboutDispenser = () => {
+    let [ref, { height }] = useMeasure();
 
     const [isOpen, setIsOpen] = useState(false);
 
     return(
-        <div className="dispenser-outter">
-            <h1>treat dispenser</h1>
-            <h3>Design insights</h3>
-            <p>
-                Given the range of treat dispensers on the market, GTD offers a sustainable and cutting-edge new product for busy pet owners who are constantly <strong>stressed about feeding their furry babies</strong> while they are away at work: a modular, easy-to-assemble, long-lasting treat and food dispenser that will ease modern pet owners' concerns about their pets' <strong>proper nutrition</strong>. 
-                <br/>
-                <br/>
-                {isOpen ? <HiddenContent/> : null}
-                <button onClick={() => setIsOpen(!isOpen)}>
-                    {isOpen ? "Read Less" : "Read More"}
-                </button>
-                <br/>
-                <br/>
-                <br/>
-                Web application is under development. In the meantime, you can check out my <a href="https://www.instagram.com/goodtime__design/" target="_blank" rel="noopener noreferrer">Instagram</a> for more updates and content.
-            </p>
-        </div>
+        <MotionConfig transition={{ duration: 0.7 }}>
+        <motion.div animate={{ height }}>
+            <div ref={ref} className="dispenser-outter" >
+                <h1>treat dispenser</h1>
+                <h3>Design insights</h3>
+                <p >
+                    Given the range of treat dispensers on the market, GTD offers a sustainable and cutting-edge new product for busy pet owners who are constantly <strong>stressed about feeding their furry babies</strong> while they are away at work: a modular, easy-to-assemble, long-lasting treat and food dispenser that will ease modern pet owners' concerns about their pets' <strong>proper nutrition</strong>. 
+                    <br/>
+                    <br/>
+                    {isOpen ? <HiddenContent/> : null}
+                    <button onClick={() => setIsOpen(!isOpen)}>
+                        {isOpen ? "Read Less" : "Read More"}
+                    </button>
+                    <br/>
+                    <br/>
+                    <br/>
+                    Web application is under development. In the meantime, you can check out my <a href="https://www.instagram.com/goodtime__design/" target="_blank" rel="noopener noreferrer">Instagram</a> for more updates and content.
+                </p>
+            </div>
+        </motion.div>
+       
+        </MotionConfig>
     )
 }
 
