@@ -6,9 +6,14 @@ import { motion, MotionConfig } from "framer-motion";
 const OriginStoryContent = () => {
   return (
     <p className="originPtag">
-      <strong>Good Time Design</strong>, or <strong>"GTD"</strong> is a platform for young independent designers and design enthusiasts to raise awareness about their conceptual design projects the platform provides a means to sell and raise capital against their CADs.<br/><br/>
+      <strong>Good Time Design</strong>, or <strong>"GTD"</strong> is a platform to monitise and exhibit my conceptual design projects and my learning in sustainable design and manufacturing practices, the platform offers a shop to exclusive one of a kind limited manufactured products.<br/><br/>
       <br/>
-      <span className="smallText-two"></span>
+      <span className="smallText-two">HQ - DLF city 5, Gurugram, HR, <strong>INDIA</strong>
+      <br/>
+      <strong>+91</strong> 99584 79837
+      <br/>
+      sauravd069<strong>@</strong>gmail.com
+      </span>
     </p>
   );
 };

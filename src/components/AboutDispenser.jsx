@@ -32,7 +32,7 @@ const AboutDispenser = () => {
                 <br/>
                 <br/>
                 <br/>
-                the new and improved website is under development. In the meantime, you can check out my <a href="https://www.instagram.com/goodtime__design/" target="_blank" rel="noopener noreferrer">Instagram</a> for more updates and content.
+                Web application is under development. In the meantime, you can check out my <a href="https://www.instagram.com/goodtime__design/" target="_blank" rel="noopener noreferrer">Instagram</a> for more updates and content.
             </p>
         </div>
     )

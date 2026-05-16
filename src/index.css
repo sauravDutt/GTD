@@ -476,6 +476,16 @@ mark {
   background-color: #000000c4;
   color: #fff;
 }
+.originPtag {
+  width: 90%;
+  margin-left: 10px;
+  margin-top: -25px;
+  margin-bottom: 25px;
+}
+.smallText-two {
+  font-size: 11px;
+  line-height: 2px !important;
+}
 
 .small {
   font-size: 15px;
@@ -566,7 +576,7 @@ mark {
 
   }
   .left-discover {
-    width: 355px;
+    width: 365px;
   }
   .designer-intro-outter h3{
     font-size: 15px;
