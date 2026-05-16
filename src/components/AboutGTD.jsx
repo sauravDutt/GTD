@@ -6,7 +6,7 @@ import { motion, MotionConfig } from "framer-motion";
 const OriginStoryContent = () => {
   return (
     <p className="originPtag">
-      <strong>Good Time Design</strong>, or <strong>"GTD"</strong> is a platform to monitise and exhibit my conceptual design projects and my learning in sustainable design and manufacturing practices, the platform offers a shop to exclusive one of a kind limited manufactured products.<br/><br/>
+      <strong>Good Time Design</strong>, or <strong>"GTD"</strong> is a platform to monitise and exhibit my conceptual design projects and my learnings towards sustainable design and manufacturing practices, the platform offers a shop to exclusive one of a kind limited manufactured products.<br/><br/>
       <br/>
       <span className="smallText-two">HQ - DLF city 5, Gurugram, HR, <strong>INDIA</strong>
       <br/>

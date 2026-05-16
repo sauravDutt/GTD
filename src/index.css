@@ -447,7 +447,7 @@ mark {
   width: 370px;
   overflow: hidden;
   border-radius: 10px;
-  grid-template-columns: 75% 25%;
+  grid-template-columns: 79% 21%;
 }
 .div-left {
   background-color: #00000005;
@@ -476,7 +476,7 @@ mark {
   color: #fff;
 }
 .originPtag {
-  width: 90%;
+  width: 95%;
   margin-left: 10px;
   margin-top: -25px;
   margin-bottom: 25px;
