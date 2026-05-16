@@ -493,14 +493,13 @@ mark {
 .oneImage-discover {
   width: 220px;
   margin-left: -120px;
-  margin-top: -5px;
   /* margin-top: 380%; */
 }
 
 .oneImage-discover-new {
   width: 220px;
   margin-left: -120px;
-  margin-top: 285%;
+  margin-top: 332%;
 }
 
 @media screen and (max-width: 800px) {
