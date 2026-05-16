@@ -6,6 +6,7 @@ import AboutDispenser from './AboutDispenser'
 import CSC from './CSC';
 import { MotionConfig } from "framer-motion";
 import WorkTwo from './WorkTwo';
+import AboutGTD from './AboutGTD';
 
 const Home = () => {
     return (
@@ -21,6 +22,7 @@ const Home = () => {
                 
                 <WorkOne/>
                 <WorkTwo/>
+                <AboutGTD/>
                 <DesignerIntro/>
               </MotionConfig>
               <div className='upper-spacing-two'></div>

@@ -441,6 +441,59 @@ mark {
     margin: 0 auto;
     margin-top: -15px;
   }
+
+  .left-discover {
+  border: 2px solid #000;
+  display: grid;
+  width: 370px;
+  overflow: hidden;
+  border-radius: 10px;
+  grid-template-columns: 75% 25%;
+}
+.div-left {
+  background-color: #00000005;
+}
+.div-left h1 {
+  width: 140px;
+  height: 200px;
+  line-height: 42px;
+  margin: 0;
+  padding: 0;
+  margin-left: 10px;
+  margin-top: 5px;
+  font-size: 40px;
+}
+.div-left button {
+  width: 120px;
+  height: 40px;
+  margin: 0;
+  margin-bottom: 20px;
+  padding: 0;
+  margin-left: 8px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  background-color: #000000c4;
+  color: #fff;
+}
+
+.small {
+  font-size: 15px;
+  font-weight: 300;
+}
+.oneImage-discover {
+  width: 220px;
+  margin-left: -120px;
+  margin-top: -5px;
+  /* margin-top: 380%; */
+}
+
+.oneImage-discover-new {
+  width: 220px;
+  margin-left: -120px;
+  margin-top: 285%;
+}
+
 @media screen and (max-width: 800px) {
   .article-outter {
     width: 97%;
@@ -511,6 +564,9 @@ mark {
     font-size: 20px;
     margin-top: -55px;
 
+  }
+  .left-discover {
+    width: 355px;
   }
   .designer-intro-outter h3{
     font-size: 15px;
