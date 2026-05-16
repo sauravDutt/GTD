@@ -314,12 +314,12 @@ mark {
   color: #000;
 }
 .music-outter{
-  border: 2px solid #00000066;
+  color: #000;
+  border: 2px solid #000000c9;
   border-radius: 10px;
   width: 250px;
   padding: 10px;
   cursor: pointer;
-  color: #00000065;
 }
 .workOne-outter button {
   float: right;
@@ -338,10 +338,7 @@ mark {
   background-color: #000;
   color: #fff;
 }
-.music-outter:hover {
-  color: #000;
-  border: 2px solid #000000c9;
-}
+
 
 
 .music-outter h1{
@@ -361,7 +358,7 @@ mark {
   margin-top: 44px;
 }
 
-.music-outter button {
+.musicBtn {
   
   float: right;
   background-color: #fff;
@@ -379,8 +376,16 @@ mark {
 .bigger-title {
   font-size: 15px;
 }
-
-.music-outter button:hover {
+.musicActive{
+  float: right;
+  border-radius: 50px;
+  width: 48px;
+  height: 48px;
+  cursor: pointer;
+  padding: 5px 10px 5px 10px;
+  display: grid;
+  justify-content: center;
+  align-items: center;
   background-color: #45035ddd;
   color: #fff;
   border: 3px solid #6001838e;

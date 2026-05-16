@@ -24,7 +24,7 @@ const MusicPlay = () => {
                 A Shadow's Lament by Pianza, released in 2023 is a perfect song for my portfolio background music.
             </p>
             <audio ref={audioRef} src={process.env.PUBLIC_URL+"/music/backgroundMusic.mp3"} />
-            <button onClick={togglePlay}>
+            <button onClick={togglePlay} className={isPlaying ? "musicActive" : "musicBtn"}>
                 {isPlaying ? <PauseIcon style={{ fontSize: 30}}/> : <PlayArrowIcon style={{ fontSize: 30}}/>}
             </button>
         </div>
