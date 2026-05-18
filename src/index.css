@@ -585,9 +585,9 @@ mark {
   height: 100px;
 }
 .lcaImg-one {
-  width: 360px;
-  margin-left: 32px;
-  margin-top: -14px;
+  width: 335px;
+  margin-left: -10px;
+  margin-top: -18px;
 }
 .page {
   height: 60vh !important;
@@ -601,13 +601,15 @@ mark {
   font-size: 12px;
 }
 .lca-banner {
-  margin: 0;
+  margin: 0 auto !important;
   overflow: hidden;
   border-radius: 15px;
+  justify-content: center;
   display: grid;
-  grid-template-columns: 65% 35%;
+  width: 371px !important;
+  grid-template-columns: 60% 40%;
   height: 220px !important;
-  margin-top: -30px !important;
+  margin-top: -20px !important;
 }
 .lca-banner div {
   height: 100%;
@@ -623,6 +625,7 @@ mark {
   font-size: 14px;
   font-weight: 600;
   margin-left: 10px;
+
 }
 
 .folioTitle {
@@ -630,8 +633,9 @@ mark {
   font-family: "News";
   font-weight: 300;
   font-size: 30px;
+  margin-left: 65px;
+  margin-bottom: 5px;
   padding: 0;
-  margin: 6px 0px 0px 15px;
   z-index: 20;
 }
 
@@ -713,7 +717,11 @@ mark {
   .Behind-product-text p{
     margin: 0;
   }
+.page {
+  width: 88% !important;
+  margin: 0 auto !important;
 
+}
   
   .designIntroduction-img {
     width: 325px;
