@@ -8,6 +8,7 @@ import Home from "./Home";
 import Acadmic from "./Acadmic";
 import Shop from "./Shop";
 import UserDashboard from "./UserDashboard";
+import LCAestimationInCD from "./LCAestimationInCD";
 
 
 const Buttons = () => {
@@ -35,6 +36,7 @@ const Buttons = () => {
           <Route path="/acadmic" element={<Acadmic />} />
           <Route path="/shop" element={<Shop />} />
           <Route path="/dashboard" element={<UserDashboard />} />
+          <Route path="/lca" element={<LCAestimationInCD />} />
         </Routes>
       </Router>
     )

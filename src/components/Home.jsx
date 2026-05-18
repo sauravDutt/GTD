@@ -24,6 +24,7 @@ const Home = () => {
                 <WorkTwo/>
                 <AboutGTD/>
                 <DesignerIntro/>
+                
               </MotionConfig>
               <div className='upper-spacing-two'></div>
         </div>
