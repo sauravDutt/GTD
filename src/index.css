@@ -504,6 +504,23 @@ mark {
   margin-left: -120px;
   margin-top: 332%;
 }
+.page-title-div {
+  border-radius: 10px;
+  background-color: #fff;
+  width: 535px;
+  padding: 10px;
+  cursor: pointer;
+  color: #000;
+}
+
+.page-title {
+  font-family: "News";
+  font-weight: 300;
+  color: #00000074;
+  font-size: 40px;
+  margin: 0;
+  padding: 0;
+}
 
 @media screen and (max-width: 800px) {
   .article-outter {
@@ -537,6 +554,9 @@ mark {
     height: 315px;
   }
   .dispenser-outter {
+    width: 332px;
+  }
+  .page-title-div {
     width: 332px;
   }
   .control-btns-outter {
