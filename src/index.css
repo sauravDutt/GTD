@@ -633,8 +633,8 @@ mark {
   font-family: "News";
   font-weight: 300;
   font-size: 30px;
-  margin-left: 65px;
-  margin-bottom: 5px;
+  margin-left: 5px;
+  margin-bottom: 10px;
   padding: 0;
   z-index: 20;
 }
@@ -682,6 +682,9 @@ mark {
   }
   .dispenser-outter {
     width: 332px;
+  }
+  .Folio-outter div {
+    width: auto;
   }
   .lca-card-outter {
     width: 332px;
