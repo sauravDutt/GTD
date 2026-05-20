@@ -1,8 +1,12 @@
+
+
 const Shop = () => {
     return (
         <div className="article-outter">
               <div className='upper-spacing'></div>
-              <h1>shop</h1>
+              <div className="page-title-div">
+                <h1 className="page-title">Shop</h1>
+              </div>
               <div className='upper-spacing-two'></div>
         </div>
     )
