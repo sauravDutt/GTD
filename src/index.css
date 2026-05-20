@@ -554,7 +554,7 @@ mark {
 .page-title {
   font-family: "News";
   font-weight: 300;
-  color: #00000074;
+  color: #00000049;
   font-size: 40px;
   margin: 0;
   padding: 0;
@@ -725,7 +725,10 @@ mark {
   margin: 0 auto !important;
 
 }
-  
+  .page-title {
+    margin-top: -10px;
+    margin-bottom: -20px;
+  }
   .designIntroduction-img {
     width: 325px;
     margin-top: -276px;
