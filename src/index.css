@@ -245,6 +245,13 @@ mark {
   z-index: 30;
   cursor: pointer;
 }
+.golf-image {
+  margin: 0;
+  padding: 0;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  width: 485px;
+}
 .csc-outter h3 {
   margin: 0;
 }
@@ -722,6 +729,11 @@ mark {
   .csc-outter {
     width: 332px;
     height: 315px;
+  }
+  .golf-image {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    width: 350px;
   }
   .dispenser-outter {
     width: 332px;

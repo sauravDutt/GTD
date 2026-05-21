@@ -1,11 +1,9 @@
 import DesignerIntro from './DesignerIntro';
-import WorkOne from './WorkOne';
 import MusicPlay from './MusicPlay';
 import Github from './Github';
 import AboutDispenser from './AboutDispenser'
 import CSC from './CSC';
 import { MotionConfig } from "framer-motion";
-import WorkTwo from './WorkTwo';
 import AboutGTD from './AboutGTD';
 
 const Home = () => {
@@ -20,8 +18,7 @@ const Home = () => {
                 <Github/>
                 <MusicPlay/>
                 
-                <WorkOne/>
-                <WorkTwo/>
+                <img src= {process.env.PUBLIC_URL + "/img/golfMain.jpg"} alt="Description" className="golf-image"/>
                 <AboutGTD/>
                 <DesignerIntro/>
                 
