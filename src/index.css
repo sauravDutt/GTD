@@ -551,6 +551,20 @@ mark {
   color: #000;
 }
 
+
+.shop-outter{
+  border: 2px solid #000000e9;
+  border-radius: 10px;
+  background-color: #fff;
+  width: 90%;
+  height: 390px;
+  padding: 10px;
+  z-index: 30;
+}
+
+
+
+
 .page-title {
   font-family: "News";
   font-weight: 300;

@@ -12,6 +12,10 @@ const Shop = () => {
                     </div>
               </div>
               <hr style={{width : "100%"}}/>
+              <div className='shop-outter'>
+
+              </div>
+              <hr style={{width : "100%"}}/>
               <div className='upper-spacing-two'></div>
         </div>
     )
