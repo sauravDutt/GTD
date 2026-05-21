@@ -595,7 +595,7 @@ mark {
 }
 .page-title-icon-h1 {
   float: right;
-  margin-top: -23px;
+  margin-top: -50px;
 }
 .page-title-icon-h1:hover {
   color: #000;
@@ -754,6 +754,11 @@ mark {
     width: 325px;
     height: 30px;
     margin-top: -10px;
+  }
+
+  .page-title-icon-h1 {
+
+  margin-top: -23px;
   }
 
   .Behind-product-text h1  {
