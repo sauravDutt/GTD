@@ -559,14 +559,32 @@ mark {
   margin: 0;
   padding: 0;
 }
+.page-title-signin {
+  font-family: "News";
+  font-weight: 300;
+  color: #00000049;
+  font-size: 40px;
+  margin: 0;
+  padding: 0;
+}
+.page-title-signin:hover {
+  color: #000;
+}
 .page-title-icon {
   float: right;
   padding: 5px;
   border-radius: 50px;
   margin: 0;
-  margin-top: -25px;
+  margin-top: -50px;
   margin-bottom: -12px;
   color: #00000049; ;
+}
+.page-title-icon-h1 {
+  float: right;
+  margin-top: -23px;
+}
+.page-title-icon-h1:hover {
+  color: #000;
 }
 .Folio-outter {
   z-index: 999;
@@ -641,7 +659,8 @@ mark {
   font-family: "News";
   font-weight: 300;
   font-size: 30px;
-  margin-left: 5px;
+  margin-top: -1px;
+  margin-left: 15px;
   margin-bottom: 10px;
   padding: 0;
   z-index: 20;
@@ -664,7 +683,9 @@ mark {
 .upper-spacing {
   height: 80px;
 }
-  
+  .page-title-icon {
+  margin-top: -25px;
+}
   .outBox {
     width: 100%;
     margin-top: -5px;
