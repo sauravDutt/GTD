@@ -18,7 +18,7 @@ const Home = () => {
                 <Github/>
                 <MusicPlay/>
                 
-                <img src= {process.env.PUBLIC_URL + "/img/golfMain.jpg"} alt="Description" className="golf-image"/>
+                <img src= {process.env.PUBLIC_URL + "/img/golfOne.jpg"} alt="Description" className="golf-image"/>
                 <AboutGTD/>
                 <DesignerIntro/>
                 
