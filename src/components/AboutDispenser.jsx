@@ -22,7 +22,7 @@ const AboutDispenser = () => {
     const [isOpen, setIsOpen] = useState(false);
 
     return(
-        <MotionConfig transition={{ duration: 0.7 }}>
+        <MotionConfig transition={{ duration: 0.5 }}>
         <motion.div animate={{ height }}>
             <div ref={ref} className="dispenser-outter" >
                 <h1>treat dispenser</h1>
@@ -36,9 +36,6 @@ const AboutDispenser = () => {
                         {isOpen ? "Read Less" : "Read More"}
                     </button>
                     <br/>
-                    <br/>
-                    <br/>
-                    Web application is under development. In the meantime, you can check out my <a href="https://www.instagram.com/goodtime__design/" target="_blank" rel="noopener noreferrer">Instagram</a> for more updates and content.
                 </p>
             </div>
         </motion.div>

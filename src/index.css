@@ -171,6 +171,7 @@ mark {
   color: #000;
   overflow: hidden;
   border: 2px solid #000000e9;
+  background-color: #fff;
   border-radius: 10px;
   width: 535px;
   padding: 10px;
@@ -702,7 +703,8 @@ mark {
     width: 97%;
   }
 .upper-spacing {
-  height: 95px;
+  height: 85px;
+  margin-bottom: 10px;
 }
   .page-title-icon {
   margin-top: -25px;

@@ -1,7 +1,6 @@
 import DesignerIntro from './DesignerIntro';
 import MusicPlay from './MusicPlay';
 import Github from './Github';
-import AboutDispenser from './AboutDispenser'
 import CSC from './CSC';
 import { MotionConfig } from "framer-motion";
 
@@ -12,7 +11,7 @@ const Home = () => {
               <MotionConfig transition={{ duration: 0.5 }}>
                 
                 <CSC/>
-                <AboutDispenser/>
+                
                 
                 <Github/>
                 <MusicPlay/>
