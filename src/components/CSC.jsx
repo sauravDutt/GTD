@@ -96,7 +96,7 @@ const CSC = () => {
         >
             <div className="Behind-product-text">
                 <h1>treat dispenser</h1>
-                <p>Manufactur Ready<br/>Design</p>
+                <p>Production Ready<br/>Design</p>
             </div>
             <div className="control-btns-outter">
                 <button onClick={() => {setTypeOfImg(1)}}><RestartAltRoundedIcon style={{ fontSize: 30}}/></button>
