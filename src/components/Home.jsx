@@ -4,7 +4,6 @@ import Github from './Github';
 import AboutDispenser from './AboutDispenser'
 import CSC from './CSC';
 import { MotionConfig } from "framer-motion";
-import AboutGTD from './AboutGTD';
 
 const Home = () => {
     return (
@@ -18,8 +17,6 @@ const Home = () => {
                 <Github/>
                 <MusicPlay/>
                 
-                <img src= {process.env.PUBLIC_URL + "/img/golfOne.jpg"} alt="Description" className="golf-image"/>
-                <AboutGTD/>
                 <DesignerIntro/>
                 
               </MotionConfig>
