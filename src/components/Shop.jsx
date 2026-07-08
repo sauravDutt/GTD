@@ -12,7 +12,10 @@ const Shop = () => {
                     </div>
               </div>
               <div className='shop-outter'>
-
+                <p>
+                    Good Time Shop is a members only marketplace for independent designers and manufacturers. Enter your unique membership number below. If you are not a member yet, you can apply for membership by chicking at the user icon below.
+                </p>
+                <input type="password" name="membershipId" id="memberId" />
               </div>
               <div className='upper-spacing-two'></div>
         </div>

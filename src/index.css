@@ -561,17 +561,32 @@ mark {
 
 
 .shop-outter{
-  border: 2px solid #000000e9;
   border-radius: 10px;
   background-color: #fff;
-  width: 90%;
+  width: 80%;
   height: 350px;
   padding: 10px;
   z-index: 30;
+  display: grid;
+  grid-template-columns: auto;
+  justify-content: center;
+  margin-top: 20px;
+  box-shadow: 5px 5px 10px #d0d0d094;
 }
 
-
-
+.shop-outter p {
+  width: 90%;
+  margin: 0 auto;
+  margin-top: 39px;
+  font-size: 16px;
+}
+.shop-outter input {
+  width: 80%;
+  margin: 0 auto;
+  height: 40px;
+  padding: 10px;
+  font-size: 25px;
+}
 
 .page-title {
   font-family: "News";
