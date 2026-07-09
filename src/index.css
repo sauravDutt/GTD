@@ -576,6 +576,7 @@ mark {
 
 .shop-outter p {
   width: 90%;
+  line-height: 22px;
   margin: 0 auto;
   margin-top: 39px;
   font-size: 16px;
@@ -583,6 +584,8 @@ mark {
 .shop-outter input {
   width: 80%;
   margin: 0 auto;
+  border: 2px solid #000;
+  border-radius: 10px;
   height: 40px;
   padding: 10px;
   font-size: 25px;
