@@ -13,7 +13,7 @@ const Shop = () => {
               </div>
               <div className='shop-outter'>
                 <p>
-                    Good Time <strong>Shop</strong> is a members only marketplace for independent designers and manufacturers. Enter your unique membership number below. If you are not a member yet, you can apply for membership by chicking at the user icon below.
+                    Good Time <strong>Shop</strong> is a members only marketplace for designers and manufacturers. Enter your unique membership number below. If you are not a member yet, you can apply for membership by chicking at the user icon below.
                 </p>
                 <input type="password" name="membershipId" id="memberId" />
               </div>

@@ -563,7 +563,7 @@ mark {
 .shop-outter{
   border-radius: 10px;
   background-color: #fff;
-  width: 80%;
+  width: 70%;
   height: 350px;
   padding: 10px;
   z-index: 30;
@@ -576,10 +576,10 @@ mark {
 
 .shop-outter p {
   width: 90%;
-  line-height: 22px;
+  line-height: 20px;
   margin: 0 auto;
   margin-top: 39px;
-  font-size: 16px;
+  font-size: 17px;
 }
 .shop-outter input {
   width: 80%;
