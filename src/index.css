@@ -558,7 +558,10 @@ mark {
   cursor: pointer;
   color: #000;
 }
-
+.about-outter{
+  width: 90%;
+  margin: 0 auto;
+}
 
 .shop-outter{
   border-radius: 10px;
