@@ -562,7 +562,9 @@ mark {
   width: 90%;
   margin: 0 auto;
 }
-
+.about-outter p {
+  text-align: center;
+}
 .shop-outter{
   border-radius: 10px;
   background-color: #fff;
