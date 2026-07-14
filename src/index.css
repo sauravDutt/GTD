@@ -559,11 +559,14 @@ mark {
   color: #000;
 }
 .about-outter{
-  width: 80%;
+  width: 60%;
   margin: 0 auto;
+  margin-top: 20px;
+  height: 230px;
 }
 .about-outter p {
   font-size: 14px;
+  width: 80%;
 }
 .shop-outter{
   border-radius: 10px;
@@ -727,6 +730,9 @@ mark {
   }
 .upper-spacing {
   height: 85px;
+}
+.about-outter{
+  width: 85%;
 }
   .page-title-icon {
   margin-top: -25px;
