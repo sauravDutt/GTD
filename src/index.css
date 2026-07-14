@@ -559,11 +559,11 @@ mark {
   color: #000;
 }
 .about-outter{
-  width: 90%;
+  width: 80%;
   margin: 0 auto;
 }
 .about-outter p {
-  text-align: center;
+  font-size: 14px;
 }
 .shop-outter{
   border-radius: 10px;
