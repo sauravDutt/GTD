@@ -561,8 +561,8 @@ mark {
 .about-outter{
   width: 60%;
   margin: 0 auto;
-  margin-top: 20px;
-  height: 230px;
+  margin-top: 30px;
+  height: 160px;
 }
 .about-outter p {
   font-size: 14px;
@@ -733,6 +733,8 @@ mark {
 }
 .about-outter{
   width: 85%;
+  margin-top: 20px;
+  height: 180px;
 }
   .page-title-icon {
   margin-top: -25px;
