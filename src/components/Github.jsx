@@ -8,10 +8,10 @@ const Github = () => {
 
     return(
          <div className="workOne-outter">
-            <h1>Github</h1>
-            <h3>Web Development projects</h3>
+            <h1>Designers</h1>
+            <h3>Monitize your Concept Designs</h3>
             <p>
-                Along with industrial product design I have a keen intrest in font-end web development. Explore my github repositories 
+                Upload your CAD or 3D renders with a PDS.
             </p>
             <button onClick={() => openInNewTab("https://github.com/sauravDutt")}>
                 <GitHubIcon style={{ fontSize: 30}} />
