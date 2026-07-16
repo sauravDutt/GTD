@@ -388,24 +388,22 @@ mark {
   color: #fff;
 }
 
-
-
-.music-outter h1{
-  font-size: 19px;
-  color: #000;
-  margin: 10px 0px 5px 0px;
-  margin-left: 2px;
+.music-outter h1 {
+  margin: 0;
+  font-size: 35px;
+  text-align: right;
 }
 .music-outter h3{
-  float: right;
-  margin: 0;
-  font-size: 16px;
-  margin-left: 2px;
+
+  text-align: right;
+  color: #0000008c;
+  font-size: 27px;
+  line-height: 28px;
+  margin:10px 0px 10px 0px;
 }
-.music-outter p {
-  margin-left: 2px;
-  margin-top: 44px;
-}
+
+
+
 
 .musicBtn {
   
@@ -863,13 +861,14 @@ mark {
   .music-outter {
     width: 150px;
   }
-  .music-outter h1 {
-    font-size: 15px;
-  }
+ 
   .workOne-outter h1 {
     font-size: 25px;
   }
-  .workOne-outter h3{
+  .music-outter h1 {
+    font-size: 22px;
+  }
+  .workOne-outter h3, .music-outter h3 {
     font-size: 22px;
     line-height: 21px;
 

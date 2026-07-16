@@ -1,10 +1,10 @@
-import GitHubIcon from '@mui/icons-material/GitHub';
+// import GitHubIcon from '@mui/icons-material/GitHub';
 
 const Github = () => {
 
-    const openInNewTab = (url) => {
-        window.open(url, "_blank", "noreferrer");
-    };
+    // const openInNewTab = (url) => {
+    //     window.open(url, "_blank", "noreferrer");
+    // };
 
     return(
          <div className="workOne-outter">
@@ -13,9 +13,9 @@ const Github = () => {
             <p>
                 Upload your CAD or 3D renders with a PDS.
             </p>
-            <button onClick={() => openInNewTab("https://github.com/sauravDutt")}>
+            {/* <button onClick={() => openInNewTab("https://github.com/sauravDutt")}>
                 <GitHubIcon style={{ fontSize: 30}} />
-            </button>
+            </button> */}
         </div>
     )
 } 
