@@ -370,20 +370,8 @@ mark {
   padding: 10px;
   cursor: pointer;
 }
-.workOne-outter button {
-  float: right;
-  background-color: #fff;
-  border: 1px solid #00000025;
-  border-radius: 50px;
-  width: 48px;
-  height: 48px;
-  cursor: pointer;
-  padding: 5px 10px 5px 10px;
-  display: grid;
-  justify-content: center;
-  align-items: center;
-}
-.workOne-outter button:hover {
+
+.workOne-outter:hover, .music-outter:hover {
   background-color: #000;
   color: #fff;
 }
@@ -394,9 +382,9 @@ mark {
   text-align: right;
 }
 .music-outter h3{
-
+  
   text-align: right;
-  color: #0000008c;
+  color: #757575;
   font-size: 27px;
   line-height: 28px;
   margin:10px 0px 10px 0px;
@@ -442,7 +430,7 @@ mark {
   font-size: 35px;
 }
 .workOne-outter h3{
-  color: #0000008c;
+  color: #757575;
   font-size: 27px;
   line-height: 28px;
   margin:10px 0px 10px 0px;
