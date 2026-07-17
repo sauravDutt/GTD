@@ -7,7 +7,7 @@ const UserDashboard = () => {
                 <div></div>
                 <div className='loginContent'>
                   <h3>membership no.</h3>
-                  <input type="password"  id="memberId" placeholder="********"/>
+                  <input type="password"  id="memberId" placeholder="****"/>
                 </div>
               </div>
               <div className='signupOutter'>
