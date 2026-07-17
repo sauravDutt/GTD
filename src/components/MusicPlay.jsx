@@ -21,7 +21,7 @@ const MusicPlay = () => {
             <h1>Manufacturers</h1>
             <h3>Buy Research backed Conceptual Designs</h3>
             <p>
-                Bus Production ready conceptual designs and manufacturing rights.
+                Buy Production ready conceptual designs and manufacturing rights.
             </p>
             {/* <audio ref={audioRef} src={process.env.PUBLIC_URL+"/music/backgroundMusic.mp3"} />
             <button onClick={togglePlay} className={isPlaying ? "musicActive" : "musicBtn"}>
