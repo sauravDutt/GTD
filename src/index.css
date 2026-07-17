@@ -276,6 +276,7 @@ mark {
     background-color: #fff;
     border: 2px solid #0000009a;
     border-radius: 50px;
+    color: #000;
     width: 42px;
     height: 42px;
     cursor: pointer;
@@ -325,6 +326,7 @@ mark {
 }
 .designer-intro-outter  button {
   float: right;
+  color: #000;
   background-color: transparent;
   border: 2px solid #0000007b;
   border-radius: 10px;
@@ -342,6 +344,7 @@ mark {
   float: right;
   background-color: transparent;
   border: 2px solid #0000007b;
+  color: #000;
   border-radius: 10px;
   cursor: pointer;
   letter-spacing: 1px;
