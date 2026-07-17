@@ -564,7 +564,7 @@ mark {
   border-radius: 10px;
   background-color: #fff;
   width: 70%;
-  height: 350px;
+  height: 300px;
   padding: 10px;
   z-index: 30;
   display: grid;
@@ -573,13 +573,22 @@ mark {
   margin-top: 20px;
   box-shadow: 5px 5px 10px #d0d0d094;
 }
-
-.shop-outter p {
-  width: 90%;
-  line-height: 20px;
+.shop-outter h3 {
   margin: 0 auto;
-  margin-top: 39px;
-  font-size: 17px;
+  padding: 0;
+  width: 95%;
+  margin-bottom: -15px;
+  color: #757575;
+  margin-top: 20px;
+  font-size: 17px;  
+}
+.shop-outter p {
+  margin: 0 auto;
+  width: 85%;
+  padding: 0;
+  font-size: 14px; 
+  margin-top: -20px;
+  margin-bottom: -20px;
 }
 .shop-outter input {
   width: 80%;

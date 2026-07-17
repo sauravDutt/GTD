@@ -10,6 +10,7 @@ const Home = () => {
         <div className="article-outter">
               <div className='upper-spacing'></div>
               <MotionConfig transition={{ duration: 0.5 }}>
+                
                 <About/>
                 <CSC/>
                 
