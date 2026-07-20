@@ -1,5 +1,8 @@
 
 import ShoppingCartRoundedIcon from '@mui/icons-material/ShoppingCartRounded';
+import DigitalArt from "./DigitalArt";
+import DigitalArtOne from "./DigitalArtOne";
+import DigitalArtTwo from "./DigitalArtTwo";
 
 const Shop = () => {
     return (
@@ -11,7 +14,11 @@ const Shop = () => {
                         <ShoppingCartRoundedIcon fontSize="large" sx={{ width: "100%" }} />
                     </div>
               </div>
-              
+              <div className="main-artwork-outter">
+                <DigitalArt />
+                <DigitalArtOne />
+                <DigitalArtTwo />
+            </div>
               <div className='upper-spacing-two'></div>
         </div>
     )

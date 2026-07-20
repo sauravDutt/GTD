@@ -1,0 +1,161 @@
+{
+  "asset": {
+    "generator": "SOLIDWORKSGLTF",
+    "version": "2.0"
+  },
+  "extensionsUsed": [
+    "KHR_lights_punctual",
+    "Solidworks_custom_properties",
+    "KHR_draco_mesh_compression"
+  ],
+  "extensionsRequired": [
+    "KHR_draco_mesh_compression"
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Default - <Default>_Display State 1",
+      "nodes": [
+        0,
+        1
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "matrix": [
+        0.948872,
+        0.178818,
+        -0.260126,
+        0,
+        -0.213851,
+        0.970302,
+        -0.11306,
+        0,
+        0.232184,
+        0.162908,
+        0.958933,
+        0,
+        0.333919,
+        0.258459,
+        1.54623,
+        1
+      ],
+      "camera": 0,
+      "name": "current"
+    },
+    {
+      "mesh": 0,
+      "name": "ChairDesignOne.SLDPRT"
+    }
+  ],
+  "cameras": [
+    {
+      "type": "orthographic",
+      "orthographic": {
+        "xmag": 1,
+        "ymag": 1,
+        "zfar": 100,
+        "znear": 0.01
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3
+          },
+          "indices": 0,
+          "mode": 4,
+          "material": 1,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 0,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "accessors": [
+    {
+      "componentType": 5123,
+      "count": 14094,
+      "type": "SCALAR"
+    },
+    {
+      "componentType": 5126,
+      "count": 3249,
+      "type": "VEC3",
+      "min": [
+        -0.0775000006,
+        -0.0625,
+        0
+      ],
+      "max": [
+        0.0775000006,
+        0.0625,
+        0.100000001
+      ]
+    },
+    {
+      "componentType": 5126,
+      "count": 3249,
+      "type": "VEC3"
+    },
+    {
+      "componentType": 5126,
+      "count": 3249,
+      "type": "VEC2"
+    }
+  ],
+  "materials": [
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.498039,
+          0.498039,
+          0.498039,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 1
+      }
+    },
+    {
+      "name": "color",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.796078,
+          0.823529,
+          0.937255,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.17
+      }
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 17284
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "chairdesignone_data.bin",
+      "byteLength": 17284
+    }
+  ]
+}

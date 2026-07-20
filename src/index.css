@@ -235,6 +235,54 @@ mark {
   cursor: pointer;
 }
 
+.main-artwork-outter {
+  width: 100%;
+  display: flex;
+  overflow: hidden;
+  overflow-x: scroll;
+  flex-direction: column;
+  flex-wrap: wrap;
+  height: 455px;
+  padding-top: 40px;
+  padding-bottom: 20px;
+  margin: 0 auto;
+  margin-bottom: 20px;
+}
+.main-artwork-outter::-webkit-scrollbar {
+  width: 0px;
+  height: 0px;
+  background-color: #ffffff00;
+}
+
+.main-artwork-outter::-webkit-scrollbar-button {
+  color: #000;
+  background-color: #000;
+}
+
+.digitalArt-outter {
+  padding: 0px 0px 30px 0px;
+  overflow: hidden;
+  border-radius: 25px;
+  margin-right: 35px;
+  width: 349.5px !important;
+  box-shadow: 1px 1px 18px #00000026;
+  display: grid;
+  gap: 10px;
+  grid-template-rows: 62% 40%;
+}
+.digitalArt-outter:nth-child(1) {
+  margin-left: 9px;
+}
+.digitalArt-info {
+  border-top: 5px dotted #0000001e;
+  margin: 0;
+  padding: 0;
+  margin: 0 auto;
+  padding-top: 3px;
+  padding-left: 15px;
+  user-select: none;
+}
+
 .csc-outter {
   color: #000;
   overflow: hidden;
