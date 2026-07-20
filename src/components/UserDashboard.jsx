@@ -7,13 +7,12 @@ const UserDashboard = () => {
                 <div></div>
                 <div className='loginContent'>
                   <h3>membership no.</h3>
-                  <input type="password"  id="memberId" placeholder="****"/>
+                  <input type="password"  id="memberId" />
                 </div>
               </div>
+              <img src={process.env.PUBLIC_URL+"/img/podcast.png"} alt="Golf" className='login-img' />
               <div className='signupOutter'>
-                <p>
-                  New to Good Time Design, Join the community by clicking here.
-                </p>
+                <p>For any membership inquiries, please contact our support team. at <a href="mailto:goodtimedesign.team@gmail.com">goodtimedesign.team</a> or call us at +91 99584 79837</p>
               </div>
               <div className='upper-spacing-two'></div>
         </div>

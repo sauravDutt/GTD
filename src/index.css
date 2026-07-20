@@ -393,10 +393,15 @@ mark {
   margin:10px 0px 10px 0px;
 }
 .signupOutter {
-  width: 80%;
+  width: 100%;
   margin: 0 auto;
-  text-align: center;
   height: 50px;
+  text-align: center;
+  color: #000000a6;
+}
+.signupOutter a{
+  text-decoration: none;
+  color: #000;
 }
 .signupOutter p {
   font-size: 13px;
@@ -775,6 +780,12 @@ mark {
   width: 85%;
   margin-top: 20px;
   height: 180px;
+}
+
+.loginOutter{
+  width: 80%;
+  margin: 0 auto;
+  grid-template-columns: auto;
 }
   .page-title-icon {
   margin-top: -25px;
