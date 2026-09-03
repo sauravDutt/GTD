@@ -456,7 +456,39 @@ mark {
   font-size: 13px;
 }
 .loginOutter {
-  width: 100%;
+  width: 90%;
+  display: grid;
+  grid-template-columns: 50% 50%;
+  height: 200px;
+}
+.login-content {
+  display: flex;
+  padding-left: 20px;
+  padding-bottom: 7px;
+  border: 1px solid #000000c9;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+}
+.login-input {
+  width: 200px;
+  height: 25px;
+}
+.login-button{
+  width: 100px;
+  height: 30px;
+  background-color: #000000b6;
+  color: #fff;
+  font-weight: 900;
+  border: none;
+  border-radius: 6px;
+}
+.login-content h1{
+  font-family: "logo";
+  margin: 0;
+  margin-bottom: -5px;
+  padding: 0;
+  font-weight: 300;
 }
 .musicBtn {
   
@@ -806,11 +838,6 @@ mark {
   height: 180px;
 }
 
-.loginOutter{
-  width: 80%;
-  margin: 0 auto;
-  grid-template-columns: auto;
-}
   .page-title-icon {
   margin-top: -25px;
 }
