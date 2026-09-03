@@ -456,7 +456,7 @@ mark {
   font-size: 13px;
 }
 .loginOutter {
-  width: 90%;
+  width: 88%;
   height: 200px;
 }
 .login-content {
@@ -467,7 +467,10 @@ mark {
 }
 .login-input {
   width: 200px;
-  height: 25px;
+  height: 27px;
+padding: 5px;
+border-radius: 6px;
+  border: 2px solid #140e0ea7;
 }
 .login-button{
   width: 100px;
