@@ -457,15 +457,10 @@ mark {
 }
 .loginOutter {
   width: 90%;
-  display: grid;
-  grid-template-columns: 50% 50%;
   height: 200px;
 }
 .login-content {
   display: flex;
-  padding-left: 20px;
-  padding-bottom: 7px;
-  border: 1px solid #000000c9;
   flex-direction: column;
   justify-content: center;
   gap: 10px;
