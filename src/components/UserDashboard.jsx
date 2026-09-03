@@ -8,6 +8,9 @@ const UserDashboard = () => {
                   <h1>
                     Signin
                   </h1>
+                  <br/>
+                  <br/>
+                  <br/>
                   <input type="email" placeholder="Enter your email" className='login-input' />
                   <input type="password" placeholder="Enter your password" className='login-input' />
                   <input type="submit" value="Sign In" className='login-button' />

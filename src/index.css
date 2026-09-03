@@ -483,8 +483,10 @@ border-radius: 6px;
 }
 .login-content h1{
   font-family: "logo";
+  position: absolute;
   margin: 0;
-  margin-bottom: -5px;
+  font-size: 50px;
+  margin-top: -140px;
   padding: 0;
   font-weight: 300;
 }
