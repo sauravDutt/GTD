@@ -1,3 +1,5 @@
+import GoogleIcon from '@mui/icons-material/Google';
+
 const UserDashboard = () => {
   return (
     <div className="article-outter">
@@ -6,20 +8,17 @@ const UserDashboard = () => {
               <div className='loginOutter'>
                 <div className='login-content'>
                   <h1 className='login-heading'>
-                    signin
-                  </h1>
-                  <h1 className='login-heading-right'>
-                    signup
+                    Signin
                   </h1>
                   <br/>
                   <br/>
                   <br/>
-                  <input type="email" placeholder="Enter your email" className='login-input' />
-                  <input type="password" placeholder="Enter your password" className='login-input' />
+                  <input type="email" placeholder="email" className='login-input' />
+                  <input type="password" placeholder="password" className='login-input' />
                   <input type="submit" value="Sign In" className='login-button' />
                 </div>
                 <div className='google-login-content'>
-
+                  <GoogleIcon fontSize="medium"/>
                 </div>
               </div>
               <div className='signupOutter'>
