@@ -5,8 +5,11 @@ const UserDashboard = () => {
               <img src={process.env.PUBLIC_URL+"/img/podcast.png"} alt="Golf" className='login-img' />
               <div className='loginOutter'>
                 <div className='login-content'>
-                  <h1>
-                    Signin
+                  <h1 className='login-heading'>
+                    signin
+                  </h1>
+                  <h1 className='login-heading-right'>
+                    signup
                   </h1>
                   <br/>
                   <br/>
