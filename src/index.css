@@ -470,6 +470,7 @@ mark {
   align-items: center;
   height: 110px;
   margin-top: 65px;
+  cursor: pointer;
 }
 .google-login-content:hover, .login-button:hover {
   background-color: #000;
