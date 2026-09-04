@@ -471,6 +471,11 @@ mark {
   height: 110px;
   margin-top: 65px;
 }
+.google-login-content:hover, .login-button:hover {
+  background-color: #000;
+  color: #fff;
+  border: none;
+}
 .login-content {
   display: flex;
   flex-direction: column;

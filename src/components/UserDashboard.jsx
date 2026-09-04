@@ -18,11 +18,11 @@ const UserDashboard = () => {
                   <input type="submit" value="Sign In" className='login-button' />
                 </div>
                 <div className='google-login-content'>
-                  <GoogleIcon fontSize="medium"/>
+                  <GoogleIcon fontSize="large"/>
                 </div>
               </div>
               <div className='signupOutter'>
-                <p>For any membership inquiries, please contact our support team. at <a href="mailto:goodtimedesign.team@gmail.com">goodtimedesign.team</a> or call us at +91 99584 79837</p>
+                <p>If you wish to signup with email click here, for inquiries contact support team at <a href="mailto:goodtimedesign.team@gmail.com">goodtimedesign.team</a> or call us at +91 99584 79837</p>
               </div>
               <div className='upper-spacing-two'></div>
         </div>
