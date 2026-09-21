@@ -55,7 +55,7 @@ const DesignerIntro = () => {
             >
                 <img src={process.env.PUBLIC_URL+"/img/profileImg.jpeg"} alt="profile" className="profile-img" />
                 <h1>Saurav Dutt</h1>
-                <h3>Industrial Product Designer</h3>
+                <h3>Developer & Designer</h3>
                 {isOpen ? <Resume/> : null}
                 <button onClick={() => setIsOpen(!isOpen)}>
                     {isOpen ? "Read Less" : "Read More"}

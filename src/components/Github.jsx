@@ -1,13 +1,16 @@
-// import GitHubIcon from '@mui/icons-material/GitHub';
+// import GitHubIcon from '@mui/icons-material/GitHub
+
+import { useNavigate } from "react-router-dom";
 
 const Github = () => {
+    let navigate = useNavigate();
 
     // const openInNewTab = (url) => {
     //     window.open(url, "_blank", "noreferrer");
     // };
 
     return(
-         <div className="workOne-outter">
+         <div className="workOne-outter" onClick={() => navigate("/dashboard")}>
             <h1>Designers</h1>
             <h3>Monitize your Concept Designs</h3>
             <p>

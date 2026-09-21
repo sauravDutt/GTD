@@ -1,39 +1,11 @@
-import React, { useState } from 'react'
-import { Navigate, Link } from 'react-router-dom'
+import { Link } from 'react-router-dom'
 import GoogleIcon from '@mui/icons-material/Google';
-import { doSignInWithEmailAndPassword, doSignInWithGoogle } from '../firebase/auth'
-import {useAuth} from '../contexts/authContext'
 const UserDashboard = () => {
 
-    // const { userLoggedIn } = useAuth()
 
-    const [email, setEmail] = useState('')
-    const [password, setPassword] = useState('')
-    const [isSigningIn, setIsSigningIn] = useState(false)
-    const [errorMessage, setErrorMessage] = useState('')
-
-    const onSubmit = async (e) => {
-        e.preventDefault()
-        if(!isSigningIn) {
-            setIsSigningIn(true)
-            await doSignInWithEmailAndPassword(email, password)
-            //doSendEmailVerification()
-            setErrorMessage('error')
-        }
-    }
-
-    const onGoogleSignIn = (e) => {
-        e.preventDefault()
-        if (!isSigningIn) {
-            setIsSigningIn(true)
-            doSignInWithGoogle().catch(err => {
-                setIsSigningIn(false)
-            })
-        }
-    }
+   
   return (
     <div className="article-outter">
-      {/* {userLoggedIn && (<Navigate to={'/'} replace={true} />)} */}
               <div className='upper-spacing'></div>
               <img src={process.env.PUBLIC_URL+"/img/podcast.png"} alt="Golf" className='login-img' />
               <div className='loginOutter'>
@@ -44,13 +16,11 @@ const UserDashboard = () => {
                   <br/>
                   <br/>
                   <br/>
-                  <form  onSubmit={onSubmit}>
+                  <form >
                     <input 
                       type="email"  
                       autoComplete='email'
                       required
-                      value={email} 
-                      onChange={(e) => { setEmail(e.target.value) }} 
                       placeholder="email" 
                       className='login-input' 
                     />
@@ -58,25 +28,19 @@ const UserDashboard = () => {
                       type="password" 
                       autoComplete='current-password'
                       required
-                      value={password} onChange={(e) => { setPassword(e.target.value) }} 
                       placeholder="password" 
                       className='login-input' 
                     />
-                    {errorMessage && (
-                            <span>{errorMessage}</span>
-                        )}
                      <button
                             type="submit"
-                            disabled={isSigningIn}
                             className="login-button"
                         >
-                            {isSigningIn ? 'Signing In...' : 'Sign In'}
+                           Sign In
                         </button>
                   </form>
                  
                 </div>
-                <div className='google-login-content'
-                        onClick={(e) => { onGoogleSignIn(e) }}>
+                <div className='google-login-content'>
                   <GoogleIcon fontSize="large"/>
                 </div>
               </div>

@@ -2,8 +2,10 @@
 // import PlayArrowIcon from '@mui/icons-material/PlayArrow';
 // import PauseIcon from '@mui/icons-material/Pause';
 
-const MusicPlay = () => {
+import { useNavigate } from "react-router-dom";
 
+const MusicPlay = () => {
+    let navigate = useNavigate();
     // const[isPlaying, setIsPlaying] = useState(false);
     // const audioRef = useRef(null);
 
@@ -17,7 +19,7 @@ const MusicPlay = () => {
     // }
 
     return(
-         <div className="music-outter">
+         <div className="music-outter" onClick={() => navigate("/dashboard")}>
             <h1>Manufacturers</h1>
             <h3>Buy Research backed Conceptual Designs</h3>
             <p>
