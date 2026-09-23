@@ -1,9 +1,26 @@
 import { Link } from 'react-router-dom'
 import GoogleIcon from '@mui/icons-material/Google';
+import {auth, googleProvider} from '../firebaseConfig';
+import { signInWithPopup } from 'firebase/auth';
+import { useGlobalContext } from './AppContext';
+
 const UserDashboard = () => {
 
+  const { setGlobalValue } = useGlobalContext();
+  const { globalValue } = useGlobalContext();
 
-   
+  const loginWithGoogle = async () => {
+    try {
+      const result = await signInWithPopup(auth, googleProvider);
+      const user = result.user;
+      setGlobalValue(user);
+      console.log(globalValue);
+      console.log('User signed in with Google:', user);
+    } catch (error) {
+      console.error(error);
+    }
+  };  
+
   return (
     <div className="article-outter">
               <div className='upper-spacing'></div>
@@ -40,7 +57,7 @@ const UserDashboard = () => {
                   </form>
                  
                 </div>
-                <div className='google-login-content'>
+                <div className='google-login-content' onClick={loginWithGoogle}>
                   <GoogleIcon fontSize="large"/>
                 </div>
               </div>

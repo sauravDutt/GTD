@@ -2,17 +2,19 @@
 import NavBar from './components/NavBar';
 import './index.css';
 import Buttons from './components/Buttons';
-
+import {AppProvider} from './components/AppContext';
 
 
 
 function App() {
-  return ( 
 
+  return ( 
+    <AppProvider>
       <div className="App">
         <NavBar />
-        <Buttons/>
+        <Buttons />
       </div>
+    </AppProvider>
 
   );
 }
