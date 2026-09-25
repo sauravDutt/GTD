@@ -456,20 +456,18 @@ mark {
   font-size: 13px;
 }
 .loginOutter {
-  width: 88%;
-  height: 200px;
-  display: grid;
-  grid-template-columns: auto 49% ;
-  gap: 10px;
+  width: 93%;
+  height: 70px;
+  margin-top: -17px;
 }
 .google-login-content {
   border: 2px solid #000;
+  width: 56px;
+  height: 56px;
   border-radius: 10px;
   display: flex;
   justify-content: center;
   align-items: center;
-  height: 110px;
-  margin-top: 55px;
   cursor: pointer;
 }
 .google-login-content:hover, .login-button:hover {
@@ -494,7 +492,6 @@ border-radius: 6px;
 .login-button{
   width: 100px;
   height: 30px;
-
   background-color: #000000b6;
   color: #fff;
   font-weight: 900;
@@ -503,14 +500,25 @@ border-radius: 6px;
 }
 .login-heading{
   font-family: "logo";
-  position: absolute;
+  float: right;
   margin: 0;
   z-index: 10;
-  font-size: 50px;
-  cursor: pointer;
-  margin-top: -23px;
+  font-size: 30px;
   padding: 0;
   font-weight: 300;
+}
+
+.login-heading span {
+  font-style: bold;
+}
+
+.login-heading mark{
+  padding: 0px 2px 0px 7px;
+  padding-top: 35px;
+  cursor: pointer;
+  background-color: transparent;
+  color: #000;
+  font-weight: 400;
 }
 .musicBtn {
   
@@ -855,6 +863,9 @@ form {
 @media screen and (max-width: 800px) {
   .article-outter {
     width: 97%;
+  }
+  .login-heading{
+    font-size: 25px;
   }
 .upper-spacing {
   height: 85px;
