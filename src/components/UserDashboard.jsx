@@ -3,9 +3,12 @@
 import {auth, googleProvider} from '../firebaseConfig';
 import { signInWithPopup } from 'firebase/auth';
 import { useGlobalContext } from './AppContext';
+import { useNavigate } from 'react-router-dom';
 // import { Unstable_Popup as Popup } from '@mui/base/Unstable_Popup';
 
 const UserDashboard = () => {
+
+  let navigate = useNavigate()
 
   const { setGlobalValue } = useGlobalContext();
   const { globalValue } = useGlobalContext();
@@ -17,6 +20,7 @@ const UserDashboard = () => {
       setGlobalValue(user);
       console.log(globalValue);
       console.log('User signed in with Google:', user);
+      navigate('/user')
     } catch (error) {
       console.error(error);
     }
