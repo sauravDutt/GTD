@@ -1,7 +1,28 @@
-
+import { signOut } from "firebase/auth";
+import { auth } from "../firebaseConfig";
+import { useNavigate } from "react-router-dom";
+import { useEffect } from "react";
 
 const User = () => {
+    let navigate = useNavigate();
 
+    useEffect(() => {
+    if (!localStorage.getItem('name')) {
+      navigate("/login");
+    }
+  });
+
+    const handleSignOut = async () => {
+        try {
+            await signOut(auth);
+            localStorage.removeItem('name');
+            localStorage.removeItem('email');
+            localStorage.removeItem('photoURL');
+            navigate('/login');
+        } catch (error) {
+            console.error("Error signing out: ", error);
+        }
+    };
 
     return(
         <div style={{marginTop: '100px'}}>
@@ -10,6 +31,7 @@ const User = () => {
                 {localStorage.getItem('name')}<br/>
                 {localStorage.getItem('email')}
             </h1>
+            <button onClick={handleSignOut}>Sign Out</button>
         </div>
     )
 }

@@ -27,7 +27,7 @@ const Buttons = () => {
             <Link to="/shop" className="button-outter">
               <ShoppingCartRoundedIcon fontSize="large" sx={{ width: "100%" }} />
             </Link>
-            <Link to="/dashboard" className="button-outter">
+            <Link to="/user" className="button-outter">
               <AccountCircleOutlinedIcon fontSize="large" sx={{ width: "100%" }} />
             </Link>
           </div>
@@ -36,9 +36,9 @@ const Buttons = () => {
           <Route path="/" element={<Home />} />
           <Route path="/acadmic" element={<Acadmic />} />
           <Route path="/shop" element={<Shop />} />
-          <Route path="/dashboard" element={<UserDashboard  />} />
+          <Route path="/login" element={<UserDashboard  />} />
           <Route path="/lca" element={<LCAestimationInCD />} />
-          <Route  path="/user" element={<User/>}/>
+          <Route  path="/user" element={<User />}/>
         </Routes>
       </Router>
     )
