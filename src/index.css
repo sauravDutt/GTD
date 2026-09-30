@@ -512,6 +512,37 @@ border-radius: 6px;
   font-style: bold;
 }
 
+.user-cr-outter {
+  margin-top: 125px;
+  display: grid;
+  grid-template-columns: auto 70%;
+  justify-content: center;
+  gap: 10px;
+  align-items: center;
+}
+.user-cr-info h1{
+  margin: 0;
+  padding: 0;
+}
+
+.user-cr-info button{
+  text-decoration: none;
+  border: none;
+  background-color: transparent;
+  font-family: 'logo';
+  font-size: 20px;
+  margin: 0;
+  cursor: pointer;
+  padding: 0;
+  width: 100px;
+  font-weight: 400;
+  border-bottom: 1px solid #000;
+  margin-left: 10px;
+}
+.user-cr-info button:hover {
+  border-bottom: 2px solid #000;
+  font-weight: 900;
+}
 .login-heading mark{
   padding: 0px 2px 0px 7px;
   padding-top: 35px;
