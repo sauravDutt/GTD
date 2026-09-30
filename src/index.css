@@ -515,7 +515,7 @@ border-radius: 6px;
 .user-cr-outter {
   margin-top: 125px;
   display: grid;
-  grid-template-columns: auto 70%;
+  grid-template-columns: auto 60%;
   justify-content: center;
   gap: 10px;
   align-items: center;
