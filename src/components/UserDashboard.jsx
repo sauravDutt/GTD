@@ -19,7 +19,13 @@ const UserDashboard = () => {
       const user = result.user;
       setGlobalValue(user);
       console.log(globalValue);
-      console.log('User signed in with Google:', user);
+      const name= result.user.displayName;
+      const email= result.user.email;
+      const photoURL= result.user.photoURL;
+
+      localStorage.setItem('name', name);
+      localStorage.setItem('email', email);
+      localStorage.setItem('photoURL', photoURL);
       navigate('/user')
     } catch (error) {
       console.error(error);
