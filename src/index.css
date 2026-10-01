@@ -512,6 +512,31 @@ border-radius: 6px;
   font-style: bold;
 }
 
+.user-cr h2{
+  text-align: center;
+}
+.user-cr-choice{
+  display: grid;
+  width: 80%;
+  margin: 0 auto;
+  grid-template-columns: 50% 50%;
+  height: 80px;
+  justify-content: center;
+
+  gap: 15px;
+}
+.user-cr-choice div{
+  box-shadow: 5px 5px 10px #9d9d9db6;
+  border-radius: 20px;
+  cursor: pointer;
+}
+.user-cr-choice div h1{
+  text-align: center;
+  font-family: "news";
+  font-weight: 300;
+  margin-top: 27px;
+  padding: 0;
+}
 .user-cr-outter {
   margin-top: 125px;
   display: grid;
