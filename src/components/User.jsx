@@ -4,7 +4,7 @@ import { useNavigate } from "react-router-dom";
 import {useRef, useEffect } from "react";
 import {db} from "../firebaseConfig";
 import { collection, addDoc, getDocs } from "firebase/firestore";
-import { motion, MotionConfig } from "framer-motion";
+import { MotionConfig } from "framer-motion";
 import {useState} from "react";
 
 const Modal = ({ isOpen, onClose, children}) => {
@@ -41,6 +41,7 @@ const User = () => {
         photoURL: localStorage.getItem('photoURL'),
         about: localStorage.getItem('about')
       });
+      localStorage.setItem('category', 'Designer');
       setIsDesignerModalOpen(false)
       if (optionsRef.current) {
       optionsRef.current.style.display = "none";
@@ -57,6 +58,7 @@ const User = () => {
         photoURL: localStorage.getItem('photoURL'),
         about: localStorage.getItem('about')
       });
+      
       setIsDeveloperModalOpen(false)
       if (optionsRef.current) {
       optionsRef.current.style.display = "none";
@@ -73,6 +75,7 @@ const User = () => {
             localStorage.removeItem('email');
             localStorage.removeItem('photoURL');
             localStorage.removeItem('about');
+            localStorage.removeItem('category')
             navigate('/login');
         } catch (error) {
             console.error("Error signing out: ", error);
@@ -121,19 +124,19 @@ const User = () => {
                 <button onClick={handleSignOut}>Signout</button>
             </div>
         </div>
-        <div ref={optionsRef}>
+        {/* <div ref={optionsRef}>
             <h2>who are you?</h2>
             <div className="user-cr-choice">
-                <motion.div whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.9 }} onClick={() => {setIsDesignerModalOpen(true)}}>
+                <motion.div whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.9 }} onClick={() => {setIsDesignerModalOpen(true); localStorage.setItem('category', 'Designer');}}>
                     <h1>Designer</h1>
                 </motion.div>
-                <motion.div whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.9 }} onClick={() => {setIsDeveloperModalOpen(true)}}>
+                <motion.div whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.9 }} onClick={() => {setIsDeveloperModalOpen(true); localStorage.setItem('category', 'Manufacturing');}}>
                     <h1>Developer</h1>
                 </motion.div>
             </div>
-        </div>
+        </div> */}
         <div ref={showAbout} style={{display: "none", margin:"0 auto",marginTop: "15px", textAlign: "justify", width: "80%", borderRadius: "10px"}}>
-            {isDesignerModalOpen || isDeveloperModalOpen ? <h2 style={{fontFamily: "news"}}>Designer</h2> : <h2 style={{fontFamily: "news", fontWeight:'300', fontSize: '35px', margin:'0', padding:'0', textAlign: 'left', color:'#00000084'}}>Manufacture</h2>}
+            <h2 style={{fontFamily: "news", fontWeight:'300', fontSize: '35px', margin:'0', padding:'0', textAlign: 'left', color:'#00000084'}}>{localStorage.getItem('category')}</h2>
             <p style={{marginTop:"2px"}}>
                 {localStorage.getItem('about')}
             </p>
