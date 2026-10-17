@@ -223,6 +223,23 @@ mark {
   font-size: 14px;
 }
 
+.button-outter-logout {
+  text-decoration: none;
+  color: #000;
+  cursor: pointer;
+  height: 55px;
+  width: 55px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  background-color: #00fc0021;
+}
+.logOutBtnImg {
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+}
 .designer-intro-outter {
   color: #000;
   border: 2px solid #000000c9;

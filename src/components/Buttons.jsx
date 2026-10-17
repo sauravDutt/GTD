@@ -11,9 +11,10 @@ import UserDashboard from "./UserDashboard";
 import LCAestimationInCD from "./LCAestimationInCD";
 import User from "./User";
 
-
 const Buttons = () => {
 
+  console.log(localStorage.getItem('photoURL'));
+  
     return (
       <Router>
         <div className="header-outter">
@@ -27,9 +28,20 @@ const Buttons = () => {
             <Link to="/shop" className="button-outter">
               <ShoppingCartRoundedIcon fontSize="large" sx={{ width: "100%" }} />
             </Link>
-            <Link to="/user" className="button-outter">
-              <AccountCircleOutlinedIcon fontSize="large" sx={{ width: "100%" }} />
+            {!localStorage.getItem('photoURL') ? (
+               <Link to="/user" className="button-outter">
+                <AccountCircleOutlinedIcon fontSize="large" sx={{ width: "100%" }} />
+              </Link>
+            ):(
+              <Link className="button-outter-logout" to="/user">
+              <img
+                src={localStorage.getItem('photoURL')}
+                alt="userImage"
+                className="logOutBtnImg"
+              />
             </Link>
+            )}
+           
           </div>
         </div>
         <Routes>
