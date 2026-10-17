@@ -22,7 +22,7 @@ const AboutDispenser = () => {
     const [isOpen, setIsOpen] = useState(false);
 
     return(
-        <MotionConfig transition={{ duration: 0.5 }}>
+        <MotionConfig transition={{ duration: 0.7 }}>
         <motion.div animate={{ height }}>
             <div ref={ref} className="dispenser-outter" >
                 <h1>treat dispenser</h1>
