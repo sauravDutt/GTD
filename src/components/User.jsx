@@ -77,6 +77,7 @@ const User = () => {
             localStorage.removeItem('about');
             localStorage.removeItem('category')
             navigate('/login');
+            window.location.reload()
         } catch (error) {
             console.error("Error signing out: ", error);
         }

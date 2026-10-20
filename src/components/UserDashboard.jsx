@@ -26,6 +26,7 @@ const UserDashboard = () => {
       localStorage.setItem('email', email);
       localStorage.setItem('photoURL', photoURL);
       navigate('/user')
+      window.location.reload()
     } catch (error) {
       console.error(error);
     }
