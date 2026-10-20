@@ -19,7 +19,7 @@ const MusicPlay = () => {
     // }
 
     return(
-         <div className="music-outter" onClick={() => navigate("/dashboard")}>
+         <div className="music-outter" onClick={() => navigate("/user")}>
             <h1>Manufacturers</h1>
             <h3>Buy Research backed Conceptual Designs</h3>
             <p>

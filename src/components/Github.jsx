@@ -10,7 +10,7 @@ const Github = () => {
     // };
 
     return(
-         <div className="workOne-outter" onClick={() => navigate("/dashboard")}>
+         <div className="workOne-outter" onClick={() => navigate("/user")}>
             <h1>Designers</h1>
             <h3>Monitize your Concept Designs</h3>
             <p>
