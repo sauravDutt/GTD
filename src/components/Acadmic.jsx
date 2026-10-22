@@ -6,7 +6,7 @@ import AboutDispenser from './AboutDispenser';
 import SchoolIcon from '@mui/icons-material/School';
 const Acadmic = () => {
     return (
-        <MotionConfig transition={{ duration: 1 }}>
+        <MotionConfig transition={{ duration: 0.5 }}>
         <div className="article-outter">
               <div className='upper-spacing'></div>
               <div className="page-title-div">
