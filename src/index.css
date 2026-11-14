@@ -451,8 +451,7 @@ mark {
   font-size: 35px;
   text-align: right;
 }
-.music-outter h3{
-  
+.music-outter h3 {
   text-align: right;
   color: #757575;
   font-size: 27px;
@@ -474,9 +473,17 @@ mark {
   font-size: 13px;
 }
 .loginOutter {
-  width: 93%;
+  position: fixed;
+  z-index: 999;
+  width: 250px;
+  display: grid;
+  grid-template-columns: auto;
+  align-items: center;
+  justify-content: center;
   height: 70px;
-  margin-top: -17px;
+  top: 50%;
+  right: 5%;
+  border: 2px solid #000;
 }
 .google-login-content {
   border: 2px solid #000;
@@ -518,7 +525,6 @@ border-radius: 6px;
 }
 .login-heading{
   font-family: "logo";
-  float: right;
   margin: 0;
   z-index: 10;
   font-size: 40px;
@@ -767,7 +773,7 @@ form {
   width: 60%;
   margin: 0 auto;
   margin-top: 30px;
-  height: 160px;
+  height: 60px;
 }
 .about-outter p {
   font-size: 14px;
@@ -954,7 +960,6 @@ form {
 .about-outter{
   width: 85%;
   margin-top: 20px;
-  height: 180px;
 }
 
   .page-title-icon {

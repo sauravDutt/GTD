@@ -1,11 +1,8 @@
 const About = () => {
     return (
         <div className="about-outter">
-            <h2 style={{fontFamily: 'logo', fontSize: '34px', margin: '-24px -15px', fontWeight: '300', position:'absolute'}}>Goodtimedesign</h2>
-            <p>
-                <br/>
-                Or <strong>GTD</strong>, is a collaborative design and manufacturing community, bridging the gap between designers and manufacturers, by providing a platform for sustainable, modern and original consumer centred design solutions and their manufacturing rights.
-            </p>
+            <h2 style={{fontFamily: 'logo', fontSize: '35px', margin: '-10px -15px', fontWeight: '300', position:'absolute', lineHeight:'33px'}}>Conceptual design<br/><strong style={{fontSize: "30px", marginLeft:"10px"}}>marketplace</strong>.</h2>
+            
         </div>
     )
 }

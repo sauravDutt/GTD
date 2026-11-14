@@ -10,6 +10,7 @@ import Shop from "./Shop";
 import UserDashboard from "./UserDashboard";
 import LCAestimationInCD from "./LCAestimationInCD";
 import User from "./User";
+// import Member from "./Member";
 
 const Buttons = () => {
 
@@ -50,7 +51,8 @@ const Buttons = () => {
           <Route path="/shop" element={<Shop />} />
           <Route path="/login" element={<UserDashboard  />} />
           <Route path="/lca" element={<LCAestimationInCD />} />
-          <Route  path="/user" element={<User />}/>
+          <Route path="/user" element={<User />} />
+          {/* <Route  path="/user" element={<Member />}/> */}
         </Routes>
       </Router>
     )
